@@ -1,0 +1,173 @@
+/* ================= DASHBOARD PAGE ================= */
+.db-page { padding: 32px; max-width: 1280px; margin: 0 auto; }
+
+/* Header */
+.db-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.db-header h1 { font-size: 1.25rem; font-weight: 600; color: var(--gray-900); }
+.db-header-right { display: flex; align-items: center; gap: 12px; }
+
+.db-search-box {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 12px; background: var(--bg-surface);
+  border: 1px solid var(--border); border-radius: var(--radius-md);
+  width: 240px; transition: var(--transition);
+}
+.db-search-box:focus-within { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-light); }
+.db-search-box svg { color: var(--gray-400); flex-shrink: 0; }
+.db-search-box input { border: none; background: none; outline: none; font-size: 0.8125rem; color: var(--gray-700); flex: 1; }
+.db-search-clear { background: none; border: none; cursor: pointer; padding: 0; color: var(--gray-400); display: flex; }
+
+/* Stats */
+.db-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+.db-stat-card {
+  display: flex; align-items: center; gap: 14px;
+  padding: 20px; background: var(--bg-surface);
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.db-stat-icon {
+  width: 44px; height: 44px; border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center; color: white; flex-shrink: 0;
+}
+.db-stat-primary { background: var(--primary); }
+.db-stat-success { background: var(--success); }
+.db-stat-warning { background: var(--warning); }
+.db-stat-error { background: var(--error); }
+.db-stat-val { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); display: block; line-height: 1; }
+.db-stat-label { font-size: 0.75rem; color: var(--gray-400); margin-top: 2px; }
+
+/* Filter bar */
+.db-filter-bar {
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 12px; background: var(--bg-surface);
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  margin-bottom: 12px; flex-wrap: wrap;
+}
+.db-bu-tabs { display: flex; gap: 4px; }
+.db-bu-tab {
+  display: flex; align-items: center; gap: 5px;
+  padding: 6px 14px; border-radius: var(--radius-md);
+  font-size: 0.8125rem; font-weight: 600; border: none;
+  background: transparent; color: var(--gray-400); cursor: pointer;
+  transition: var(--transition);
+}
+.db-bu-tab:hover { background: var(--gray-50); color: var(--gray-600); }
+.db-bu-tab.active { color: white; }
+.db-bu-tab.db-bu-all.active { background: var(--gray-700); }
+.db-bu-tab.db-bu-retail.active { background: #7C3AED; }
+.db-bu-tab.db-bu-group.active { background: #EC4899; }
+.db-bu-tab.db-bu-health.active { background: #F97316; }
+.db-bu-count { font-size: 0.6875rem; opacity: 0.7; }
+
+.db-status-pills { display: flex; gap: 4px; margin-left: auto; }
+.db-pill {
+  padding: 4px 10px; border-radius: 12px;
+  font-size: 0.6875rem; font-weight: 600; text-transform: capitalize;
+  border: 1px solid var(--border); background: white; color: var(--gray-500);
+  cursor: pointer; transition: var(--transition);
+}
+.db-pill:hover { border-color: var(--gray-300); }
+.db-pill.active { color: white; border-color: transparent; }
+.db-pill-uploaded.active { background: var(--gray-500); }
+.db-pill-processing.active { background: var(--warning); }
+.db-pill-processed.active { background: var(--success); }
+.db-pill-failed.active { background: var(--error); }
+
+.db-clear-btn {
+  display: flex; align-items: center; gap: 4px;
+  padding: 4px 10px; border-radius: var(--radius-sm);
+  font-size: 0.75rem; font-weight: 500; border: none;
+  background: #FEF2F2; color: #DC2626; cursor: pointer;
+}
+.db-clear-btn:hover { background: #FEE2E2; }
+
+/* Cascade row */
+.db-cascade-row {
+  display: flex; gap: 20px;
+  padding: 10px 14px; background: var(--gray-50);
+  border: 1px solid var(--border); border-radius: var(--radius-md);
+  margin-bottom: 16px; flex-wrap: wrap;
+  animation: slideDown 0.2s ease-out;
+}
+@keyframes slideDown { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+.db-cascade-group { display: flex; align-items: center; gap: 8px; }
+.db-cascade-label { font-size: 0.6875rem; font-weight: 600; color: var(--gray-500); text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
+.db-cascade-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.db-cascade-chip {
+  padding: 3px 10px; border-radius: 12px;
+  font-size: 0.6875rem; font-weight: 500;
+  border: 1px solid var(--border); background: white; color: var(--gray-600);
+  cursor: pointer; transition: var(--transition);
+}
+.db-cascade-chip:hover { border-color: var(--primary); color: var(--primary); }
+.db-cascade-chip.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+/* Table */
+.db-table-container {
+  background: var(--bg-surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.db-table-head {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 20px; border-bottom: 1px solid var(--border);
+}
+.db-table-title { font-size: 0.875rem; font-weight: 600; color: var(--gray-900); }
+.db-table-count { font-size: 0.75rem; color: var(--gray-400); }
+
+.db-table { width: 100%; border-collapse: collapse; }
+.db-table th {
+  text-align: left; padding: 10px 20px;
+  font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--gray-400); font-weight: 600;
+  background: var(--gray-50); border-bottom: 1px solid var(--border);
+}
+.db-table td { padding: 14px 20px; border-bottom: 1px solid var(--gray-100); font-size: 0.8125rem; }
+.db-table tr:last-child td { border-bottom: none; }
+.db-table tbody tr:hover td { background: #FAFBFC; }
+
+.db-doc-cell { display: flex; align-items: center; gap: 10px; }
+.db-doc-icon {
+  width: 34px; height: 34px; border-radius: var(--radius-md);
+  background: var(--gray-100); color: var(--gray-500);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.db-doc-name { font-weight: 600; color: var(--gray-900); font-size: 0.8125rem; }
+.db-doc-meta { font-size: 0.6875rem; color: var(--gray-400); display: flex; gap: 6px; margin-top: 1px; }
+.db-doc-meta span + span::before { content: '\00B7'; margin-right: 6px; }
+.db-date-cell { font-size: 0.8125rem; color: var(--gray-500); white-space: nowrap; }
+
+.db-type-badge {
+  font-size: 0.6875rem; font-weight: 600; padding: 2px 8px;
+  background: #EFF6FF; color: #3B82F6; border-radius: 8px;
+}
+
+.db-tags-cell { display: flex; flex-wrap: wrap; gap: 3px; }
+.db-lob-pill { font-size: 0.625rem; font-weight: 600; padding: 2px 8px; border-radius: 8px; color: white; }
+.db-lob-retail { background: #7C3AED; }
+.db-lob-group { background: #EC4899; }
+.db-lob-health { background: #F97316; }
+.db-code-pill { font-size: 0.625rem; font-weight: 500; padding: 2px 6px; border-radius: 6px; background: #E0E7FF; color: #3730A3; }
+.db-custom-pill { font-size: 0.625rem; font-weight: 500; padding: 2px 6px; border-radius: 6px; background: #FCE7F3; color: #9D174D; }
+.db-fund-pill { font-size: 0.6rem; font-weight: 500; padding: 2px 6px; border-radius: 6px; background: #ECFDF5; color: #065F46; }
+
+.db-actions-cell { display: flex; gap: 4px; }
+
+.db-empty { text-align: center; padding: 48px 20px; color: var(--gray-400); }
+.db-empty svg { margin-bottom: 12px; }
+.db-empty p { margin-bottom: 16px; font-size: 0.875rem; }
+
+/* Status badge (reused) */
+.status-badge { padding: 3px 8px; border-radius: 8px; font-size: 0.6875rem; font-weight: 600; text-transform: capitalize; }
+.status-badge.uploaded { background: var(--gray-100); color: var(--gray-600); }
+.status-badge.processing { background: #FEF3C7; color: #92400E; }
+.status-badge.processed { background: #D1FAE5; color: #065F46; }
+.status-badge.failed { background: #FEE2E2; color: #991B1B; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .db-stats { grid-template-columns: repeat(2, 1fr); }
+  .db-filter-bar { flex-direction: column; align-items: stretch; }
+  .db-status-pills { margin-left: 0; }
+  .db-cascade-row { flex-direction: column; }
+}

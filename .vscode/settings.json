@@ -1,0 +1,11 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "dotnet list": true,
+        "dotnet restore": true,
+        "dotnet clean": true,
+        "dotnet build": true,
+        "dotnet package": true,
+        "dotnet run": true,
+        "func": true
+    }
+}

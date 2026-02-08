@@ -1,0 +1,131 @@
+{
+  "planVersion": "1.1",
+  "timestamp": "2026-01-30T21:09:46Z",
+  "originalQuestion": "If I suffer paraplegia, how long will benefits be paid and is there any waiting period waiver?",
+  "rewrittenQuestion": "Paraplegia: payment period (specific injuries) and waiting period rules/waiver.",
+  "intent": "benefit_schedule",
+  "confidence": 0.84,
+  "detectedConcepts": [
+    {
+      "kind": "keyword",
+      "value": "paraplegia",
+      "normalized": "paraplegia",
+      "mappedIds": {
+        "sectionIds": [
+          "sec::specific-injuries-benefit"
+        ],
+        "tableIds": [
+          "tbl::specific-injuries-payment-periods"
+        ]
+      },
+      "confidence": 0.85,
+      "evidence": [
+        "Matched table row keyword: paraplegia"
+      ]
+    },
+    {
+      "kind": "canonicalTerm",
+      "value": "waiting_period",
+      "normalized": "waiting period",
+      "mappedIds": {
+        "termIds": [
+          "term::waiting-period"
+        ],
+        "sectionIds": [
+          "sec::important-definitions"
+        ]
+      },
+      "confidence": 0.8,
+      "evidence": [
+        "Matched canonical term from section canonicalTerms"
+      ]
+    }
+  ],
+  "artefactTargets": [
+    "table",
+    "section",
+    "definition"
+  ],
+  "filters": {
+    "docId": "cmla-income-care-plus-2011-11",
+    "type": [
+      "table",
+      "section",
+      "definition"
+    ]
+  },
+  "queries": [
+    {
+      "id": "q1",
+      "text": "Specific injuries payment period for paraplegia",
+      "typeBias": "table",
+      "filters": {
+        "type": "table",
+        "tableId": "tbl::specific-injuries-payment-periods"
+      },
+      "notes": "Retrieve exact payment period from the injuries payment periods table."
+    },
+    {
+      "id": "q2",
+      "text": "Specific Injuries Benefit conditions and how payment period applies",
+      "typeBias": "section",
+      "filters": {
+        "type": "section",
+        "sectionId": "sec::specific-injuries-benefit"
+      },
+      "notes": "Retrieve narrative rules/conditions around the benefit."
+    },
+    {
+      "id": "q3",
+      "text": "Waiting Period definition and any waiver conditions for serious injuries",
+      "typeBias": "definition",
+      "filters": {
+        "type": "definition",
+        "termId": "term::waiting-period"
+      },
+      "notes": "Retrieve definition plus waiver-related rules (may be in definition text)."
+    }
+  ],
+  "retrievalProfile": {
+    "mode": "hybrid",
+    "topKByType": {
+      "table": 3,
+      "section": 5,
+      "definition": 3,
+      "formula": 2,
+      "toc": 2
+    },
+    "useSemanticRanker": true,
+    "useCaptions": true
+  },
+  "expansionPolicy": {
+    "enableExpansion": true,
+    "maxHops": 2,
+    "includeParents": 1,
+    "includeChildren": 0,
+    "includeSiblings": false,
+    "includeLinkedArtefacts": {
+      "tables": true,
+      "formulas": true,
+      "definitions": true,
+      "toc": false
+    },
+    "artefactExpansionLimits": {
+      "maxSections": 10,
+      "maxTables": 5,
+      "maxFormulas": 3,
+      "maxDefinitions": 8,
+      "maxToc": 0
+    },
+    "preferSameSection": true,
+    "dedupeById": true,
+    "stopWhenEvidenceSufficient": true
+  },
+  "expectedEvidence": [
+    "pdfPages",
+    "printedPages",
+    "sectionId",
+    "tableId",
+    "termId"
+  ]
+}

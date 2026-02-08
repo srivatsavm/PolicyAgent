@@ -1,0 +1,510 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/pds-retrieval-plan.schema.v2.json",
+  "title": "PDS Retrieval Plan",
+  "description": "Structured retrieval plan produced by a query rewriter/decomposer for Azure AI Search over PDS artefacts, with deterministic expansionPolicy for related artefact stitching.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "intent",
+    "detectedConcepts",
+    "artefactTargets",
+    "queries",
+    "expectedEvidence"
+  ],
+  "properties": {
+    "planVersion": {
+      "type": "string",
+      "default": "1.1"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "originalQuestion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rewrittenQuestion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intent": {
+      "type": "string",
+      "enum": [
+        "definition_lookup",
+        "benefit_schedule",
+        "calculation",
+        "eligibility",
+        "exclusions",
+        "navigation",
+        "claims_process",
+        "premiums",
+        "general"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "detectedConcepts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/detectedConcept"
+      }
+    },
+    "artefactTargets": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/artefactType"
+      }
+    },
+    "filters": {
+      "$ref": "#/$defs/filters"
+    },
+    "queries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/subQuery"
+      }
+    },
+    "retrievalProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "hybrid",
+            "text",
+            "vector"
+          ],
+          "default": "hybrid"
+        },
+        "topKByType": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "section": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 5
+            },
+            "definition": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 3
+            },
+            "table": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 3
+            },
+            "formula": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 2
+            },
+            "toc": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 2
+            }
+          }
+        },
+        "useSemanticRanker": {
+          "type": "boolean",
+          "default": true
+        },
+        "useCaptions": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "expansionPolicy": {
+      "$ref": "#/$defs/expansionPolicy"
+    },
+    "expectedEvidence": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/evidenceField"
+      }
+    }
+  },
+  "$defs": {
+    "artefactType": {
+      "type": "string",
+      "enum": [
+        "section",
+        "definition",
+        "table",
+        "formula",
+        "toc"
+      ]
+    },
+    "evidenceField": {
+      "type": "string",
+      "enum": [
+        "pdfPages",
+        "printedPages",
+        "pageRangeStart",
+        "pageRangeEnd",
+        "sectionId",
+        "tableId",
+        "formulaId",
+        "termId",
+        "sourceFile"
+      ]
+    },
+    "detectedConcept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "value"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "canonicalTerm",
+            "definitionTerm",
+            "keyword",
+            "section"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalized": {
+          "type": "string"
+        },
+        "mappedIds": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "sectionIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "termIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "tableIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "formulaIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "filters": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "docId": {
+          "type": "string"
+        },
+        "type": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/artefactType"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/artefactType"
+              }
+            }
+          ]
+        },
+        "sectionId": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "termId": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "tableId": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "formulaId": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "pdfPage": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          ]
+        },
+        "printedPage": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "subQuery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "typeBias": {
+          "$ref": "#/$defs/artefactType"
+        },
+        "filters": {
+          "$ref": "#/$defs/filters"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "expansionPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Deterministic post-retrieval expansion rules for stitching related artefacts (context expansion).",
+      "required": [
+        "enableExpansion",
+        "maxHops",
+        "includeParents",
+        "includeChildren",
+        "includeSiblings",
+        "includeLinkedArtefacts",
+        "artefactExpansionLimits",
+        "preferSameSection",
+        "dedupeById",
+        "stopWhenEvidenceSufficient"
+      ],
+      "properties": {
+        "enableExpansion": {
+          "type": "boolean",
+          "default": true
+        },
+        "maxHops": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "default": 2
+        },
+        "includeParents": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "default": 1
+        },
+        "includeChildren": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5,
+          "default": 0
+        },
+        "includeSiblings": {
+          "type": "boolean",
+          "default": false
+        },
+        "includeLinkedArtefacts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tables",
+            "formulas",
+            "definitions",
+            "toc"
+          ],
+          "properties": {
+            "tables": {
+              "type": "boolean",
+              "default": true
+            },
+            "formulas": {
+              "type": "boolean",
+              "default": true
+            },
+            "definitions": {
+              "type": "boolean",
+              "default": true
+            },
+            "toc": {
+              "type": "boolean",
+              "default": false
+            }
+          }
+        },
+        "artefactExpansionLimits": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "maxSections",
+            "maxTables",
+            "maxFormulas",
+            "maxDefinitions",
+            "maxToc"
+          ],
+          "properties": {
+            "maxSections": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200,
+              "default": 20
+            },
+            "maxTables": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200,
+              "default": 10
+            },
+            "maxFormulas": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200,
+              "default": 10
+            },
+            "maxDefinitions": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200,
+              "default": 20
+            },
+            "maxToc": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 200,
+              "default": 10
+            }
+          }
+        },
+        "preferSameSection": {
+          "type": "boolean",
+          "default": true
+        },
+        "dedupeById": {
+          "type": "boolean",
+          "default": true
+        },
+        "stopWhenEvidenceSufficient": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  }
+}

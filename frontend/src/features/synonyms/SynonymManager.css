@@ -1,0 +1,201 @@
+.sm-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.sm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.sm-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--gray-800);
+}
+.sm-stats {
+  display: flex;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--gray-500);
+}
+.sm-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 12px;
+}
+
+/* Toolbar */
+.sm-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.sm-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--gray-400);
+}
+.sm-search-input {
+  border: none;
+  outline: none;
+  font-size: 0.82rem;
+  width: 200px;
+  background: transparent;
+}
+.sm-toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Table */
+.sm-table {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 24px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+.sm-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 90px 90px;
+  align-items: center;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.82rem;
+  transition: background var(--transition);
+}
+.sm-row:hover { background: var(--gray-50); }
+.sm-row-header {
+  background: var(--gray-50);
+  font-weight: 600;
+  color: var(--gray-500);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.sm-row-header:hover { background: var(--gray-50); }
+.sm-col-synonym, .sm-col-canonical { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sm-canonical-text { font-family: monospace; font-size: 0.78rem; color: var(--gray-500); }
+.sm-col-actions {
+  display: flex;
+  gap: 4px;
+}
+.sm-source-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.sm-source-auto { background: var(--gray-100); color: var(--gray-500); }
+.sm-source-user { background: var(--primary-light); color: var(--primary); }
+.sm-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  border-radius: var(--radius-sm);
+  color: var(--gray-400);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.sm-action-btn:hover { background: var(--gray-100); color: var(--gray-600); }
+.sm-action-save:hover { color: var(--success); }
+.sm-action-cancel:hover { color: var(--gray-600); }
+.sm-action-delete:hover { color: var(--error); }
+.sm-edit-input {
+  width: 100%;
+  padding: 4px 8px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  outline: none;
+}
+.sm-empty-row {
+  padding: 24px;
+  text-align: center;
+  color: var(--gray-400);
+  font-size: 0.85rem;
+}
+
+/* Add Section */
+.sm-add-section {
+  padding: 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+.sm-add-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.sm-add-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sm-add-field label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--gray-500);
+}
+.sm-add-input {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  width: 220px;
+  outline: none;
+  transition: border-color var(--transition);
+}
+.sm-add-input:focus { border-color: var(--primary); }
+
+/* Test */
+.sm-test-section {
+  padding: 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.sm-test-desc {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+  margin-bottom: 10px;
+}
+.sm-test-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.sm-test-result {
+  padding: 10px 14px;
+  background: var(--gray-50);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--gray-600);
+  font-weight: 500;
+}

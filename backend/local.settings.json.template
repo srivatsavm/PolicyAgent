@@ -1,0 +1,20 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    
+    "CosmosDb_Endpoint": "https://<your-cosmosdb-account>.documents.azure.com:443/",
+    "CosmosDb_Key": "<your-cosmosdb-key>",
+    "CosmosDb_DatabaseName": "PolicyAgentDB",
+    
+    "BlobStorage_ConnectionString": "DefaultEndpointsProtocol=https;AccountName=<your-storage-account>;AccountKey=<your-storage-key>;EndpointSuffix=core.windows.net",
+    "BlobStorage_ContainerName": "policy-documents",
+    
+    "AzureOpenAI_Endpoint": "https://<your-openai-resource>.openai.azure.com/",
+    "AzureOpenAI_ApiKey": "<your-openai-api-key>",
+    "AzureOpenAI_DeploymentName": "gpt-4",
+    
+    "EnableLLMEnhancement": "true"
+  }
+}

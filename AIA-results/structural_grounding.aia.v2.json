@@ -1,0 +1,3289 @@
+{
+  "type": "structural_grounding",
+  "description": "Enterprise structural grounding for PDS routing: hierarchical section graph + toc skeleton + category routing.",
+  "meta": {
+    "docId": "cmla-life-insurance-aia-2025-03",
+    "sourceFile": "AIA-life-insurance-pds.json",
+    "sourceSha256": "f0ffaf3378ab572594147da39274115c9cd020561a4de7e974314151f88f4c96",
+    "generatedAt": "2026-01-30T21:42:19Z",
+    "counts": {
+      "tocEntries": 58,
+      "sections": 58,
+      "tables": 4,
+      "definitionTerms": 38
+    },
+    "version": "2.0"
+  },
+  "data": {
+    "rootSectionIds": [
+      "sec::how-this-product-disclosure-statement-and-policy-document-pds-works",
+      "sec::who-issues-your-policy",
+      "sec::issuing-cover",
+      "sec::welcome-to-life-insurance-provided-by-aia-australia",
+      "sec::why-choose-life-insurance-provided-by-aia-australia",
+      "sec::life-insurance-overview",
+      "sec::applying-for-cover",
+      "sec::what-youre-covered-for",
+      "sec::additional-cover-options",
+      "sec::what-youre-not-covered-for",
+      "sec::benefit-indexation",
+      "sec::aia-vitality",
+      "sec::how-the-claim-process-works",
+      "sec::premiums-and-charges",
+      "sec::cancelling-or-changing-your-cover-or-personal-information",
+      "sec::how-your-policy-works",
+      "sec::other-things-to-consider-risks",
+      "sec::who-to-contact",
+      "sec::your-information",
+      "sec::definitions",
+      "sec::direct-debit-request-service-agreement"
+    ],
+    "sections": [
+      {
+        "sectionId": "sec::how-this-product-disclosure-statement-and-policy-document-pds-works",
+        "title": "How this Product Disclosure Statement and Policy Document (PDS) works",
+        "sectionPath": "How this Product Disclosure Statement and Policy Document (PDS) works",
+        "level": 1,
+        "tocOrder": 1,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          2
+        ],
+        "printedPages": [
+          2
+        ],
+        "pageRange": {
+          "end": 2,
+          "start": 2
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "product_disclosure_statement"
+          ],
+          "keywords": [
+            "product disclosure statement",
+            "pds",
+            "policy document",
+            "life insurance",
+            "aia australia",
+            "terms and conditions",
+            "exclusions",
+            "general nature",
+            "personal circumstances",
+            "financial adviser"
+          ],
+          "guideHints": [
+            "Use for questions about the PDS structure and purpose.",
+            "Use for questions about general information and disclaimers."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::who-issues-your-policy",
+        "title": "Who issues your policy?",
+        "sectionPath": "Who issues your policy?",
+        "level": 1,
+        "tocOrder": 2,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          2
+        ],
+        "printedPages": [
+          2
+        ],
+        "pageRange": {
+          "end": 2,
+          "start": 2
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "insurer",
+            "commission"
+          ],
+          "keywords": [
+            "aia australia limited",
+            "commonwealth bank",
+            "cba",
+            "issuer",
+            "distributor",
+            "afsl",
+            "abn",
+            "related corporations",
+            "commission"
+          ],
+          "guideHints": [
+            "Use for questions about who provides and issues the insurance.",
+            "Use for questions about the relationship between AIA Australia and Commonwealth Bank."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::issuing-cover",
+        "title": "Issuing cover",
+        "sectionPath": "Issuing cover",
+        "level": 1,
+        "tocOrder": 3,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          2
+        ],
+        "printedPages": [
+          3
+        ],
+        "pageRange": {
+          "end": 3,
+          "start": 3
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_commencement_date",
+            "policy_owner_role",
+            "policy_schedule",
+            "premium",
+            "application_form"
+          ],
+          "keywords": [
+            "policy commencement date",
+            "policy owner",
+            "policy schedule",
+            "premium payment",
+            "application",
+            "declarations",
+            "terms and conditions"
+          ],
+          "guideHints": [
+            "Use for questions about when and how cover is issued.",
+            "Use for questions about policy commencement requirements."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::welcome-to-life-insurance-provided-by-aia-australia",
+        "title": "Welcome to Life Insurance provided by AIA Australia",
+        "sectionPath": "Welcome to Life Insurance provided by AIA Australia",
+        "level": 1,
+        "tocOrder": 4,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          4
+        ],
+        "printedPages": [
+          6
+        ],
+        "pageRange": {
+          "end": 6,
+          "start": 6
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "life_cover",
+            "trauma_benefit",
+            "tpd_benefit"
+          ],
+          "keywords": [
+            "life insurance",
+            "aia australia",
+            "commonwealth bank",
+            "financial protection",
+            "life cover",
+            "trauma cover",
+            "tpd cover",
+            "loved ones",
+            "financial future"
+          ],
+          "guideHints": [
+            "Use for questions about the introduction to Life Insurance.",
+            "Use for questions about why life insurance is important."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::why-choose-life-insurance-provided-by-aia-australia",
+        "title": "Why choose Life Insurance provided by AIA Australia?",
+        "sectionPath": "Why choose Life Insurance provided by AIA Australia?",
+        "level": 1,
+        "tocOrder": 5,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          4
+        ],
+        "printedPages": [
+          6,
+          7
+        ],
+        "pageRange": {
+          "end": 7,
+          "start": 6
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "life_cover",
+            "tpd_cover",
+            "trauma_cover",
+            "funeral_advance_benefit",
+            "premium_discount",
+            "partner_discount",
+            "income_protection"
+          ],
+          "keywords": [
+            "comprehensive cover",
+            "advance payment",
+            "tpd cover",
+            "trauma cover",
+            "aia vitality",
+            "premium discount",
+            "online application",
+            "worldwide cover",
+            "income protection",
+            "partner discount"
+          ],
+          "guideHints": [
+            "Use for questions about key features and benefits of the policy.",
+            "Use for questions about discounts and additional benefits available."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::life-insurance-overview",
+        "title": "Life Insurance overview",
+        "sectionPath": "Life Insurance overview",
+        "level": 1,
+        "tocOrder": 6,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          4,
+          5
+        ],
+        "printedPages": [
+          7,
+          8,
+          9
+        ],
+        "pageRange": {
+          "end": 9,
+          "start": 7
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "life_cover",
+            "tpd_cover",
+            "trauma_cover",
+            "sum_insured",
+            "terminal_illness_benefit",
+            "final_expenses_benefit",
+            "life_events_increase_benefit"
+          ],
+          "keywords": [
+            "life cover",
+            "tpd cover",
+            "trauma cover",
+            "sum insured",
+            "age at entry",
+            "eligibility",
+            "expiry age",
+            "minimum sum insured",
+            "maximum sum insured",
+            "terminal illness benefit",
+            "final expenses benefit",
+            "life events increases"
+          ],
+          "guideHints": [
+            "Use for questions about cover types and amounts available.",
+            "Use for questions about eligibility and age limits for each cover type."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::applying-for-cover",
+        "title": "Applying for cover",
+        "sectionPath": "Applying for cover",
+        "level": 1,
+        "tocOrder": 7,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::eligibility-requirements",
+          "sec::application-process",
+          "sec::when-does-your-cover-start-and-stop",
+          "sec::if-you-change-your-mind-the-cooling-off-period"
+        ],
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ],
+        "pageRange": {
+          "end": 10,
+          "start": 10
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "life_insured_role",
+            "policy_owner_role"
+          ],
+          "keywords": [
+            "eligibility",
+            "application",
+            "life insured",
+            "policy owner"
+          ],
+          "guideHints": [
+            "Use for questions about who can apply for cover."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::eligibility-requirements",
+        "title": "Eligibility requirements",
+        "sectionPath": "Applying for cover > Eligibility requirements",
+        "level": 2,
+        "tocOrder": 8,
+        "parentSectionId": "sec::applying-for-cover",
+        "childSectionIds": [],
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ],
+        "pageRange": {
+          "end": 10,
+          "start": 10
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "commonwealth bank customer",
+            "australian citizen",
+            "permanent resident",
+            "new zealand citizen",
+            "age requirements",
+            "life cover",
+            "tpd cover",
+            "trauma cover"
+          ],
+          "guideHints": [
+            "Use for questions about eligibility criteria for applying.",
+            "Use for questions about age and residency requirements."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::application-process",
+        "title": "Application process",
+        "sectionPath": "Applying for cover > Application process",
+        "level": 2,
+        "tocOrder": 9,
+        "parentSectionId": "sec::applying-for-cover",
+        "childSectionIds": [],
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ],
+        "pageRange": {
+          "end": 10,
+          "start": 10
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "application_form",
+            "underwriting"
+          ],
+          "keywords": [
+            "online application",
+            "netbank",
+            "commbank app",
+            "health questions",
+            "medical questions",
+            "lifestyle questions",
+            "underwriting"
+          ],
+          "guideHints": [
+            "Use for questions about how to apply for cover.",
+            "Use for questions about the underwriting process."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::when-does-your-cover-start-and-stop",
+        "title": "When does your cover start and stop?",
+        "sectionPath": "Applying for cover > When does your cover start and stop?",
+        "level": 2,
+        "tocOrder": 10,
+        "parentSectionId": "sec::applying-for-cover",
+        "childSectionIds": [],
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10,
+          11
+        ],
+        "pageRange": {
+          "end": 11,
+          "start": 10
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_commencement_date",
+            "policy_expiry_date",
+            "cover_start",
+            "cover_end",
+            "policy_termination"
+          ],
+          "keywords": [
+            "policy commencement date",
+            "cover start",
+            "cover end",
+            "expiry date",
+            "policy schedule",
+            "premium payment",
+            "death",
+            "benefit payment",
+            "cancellation"
+          ],
+          "guideHints": [
+            "Use for questions about when cover begins and ends.",
+            "Use for questions about conditions that terminate cover."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::if-you-change-your-mind-the-cooling-off-period",
+        "title": "If you change your mind - the cooling-off period",
+        "sectionPath": "Applying for cover > If you change your mind - the cooling-off period",
+        "level": 2,
+        "tocOrder": 11,
+        "parentSectionId": "sec::applying-for-cover",
+        "childSectionIds": [],
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          11
+        ],
+        "pageRange": {
+          "end": 11,
+          "start": 11
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "cooling_off_period"
+          ],
+          "keywords": [
+            "cooling-off period",
+            "30 day",
+            "cancel policy",
+            "full refund",
+            "premiums paid",
+            "policy documents",
+            "claim exception"
+          ],
+          "guideHints": [
+            "Use for questions about cancelling the policy after purchase.",
+            "Use for questions about the cooling-off period and refunds."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::what-youre-covered-for",
+        "title": "What you're covered for",
+        "sectionPath": "What you're covered for",
+        "level": 1,
+        "tocOrder": 12,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::main-benefit-life-cover",
+          "sec::built-in-benefit-life-events-increases-benefit"
+        ],
+        "pdfPages": [
+          7
+        ],
+        "printedPages": [
+          12
+        ],
+        "pageRange": {
+          "end": 12,
+          "start": 12
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "covered",
+            "benefits"
+          ],
+          "guideHints": [
+            "Use for questions about what is covered under the policy."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::main-benefit-life-cover",
+        "title": "Main benefit - Life cover",
+        "sectionPath": "What you're covered for > Main benefit - Life cover",
+        "level": 2,
+        "tocOrder": 13,
+        "parentSectionId": "sec::what-youre-covered-for",
+        "childSectionIds": [],
+        "pdfPages": [
+          7
+        ],
+        "printedPages": [
+          12,
+          13
+        ],
+        "pageRange": {
+          "end": 13,
+          "start": 12
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "life_cover",
+            "terminal_illness_benefit",
+            "funeral_advance_benefit",
+            "sum_insured"
+          ],
+          "keywords": [
+            "life cover",
+            "lump sum benefit",
+            "death",
+            "terminal illness",
+            "advance payment",
+            "funeral costs",
+            "death certificate",
+            "minimum cover",
+            "maximum cover",
+            "sum insured"
+          ],
+          "guideHints": [
+            "Use for questions about Life cover benefits and amounts.",
+            "Use for questions about death and terminal illness payments."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "title": "Built-in benefit - Life Events Increases benefit",
+        "sectionPath": "What you're covered for > Built-in benefit - Life Events Increases benefit",
+        "level": 2,
+        "tocOrder": 14,
+        "parentSectionId": "sec::what-youre-covered-for",
+        "childSectionIds": [],
+        "pdfPages": [
+          8
+        ],
+        "printedPages": [
+          14,
+          15
+        ],
+        "pageRange": {
+          "end": 15,
+          "start": 14
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "life_events_increase_benefit"
+          ],
+          "keywords": [
+            "life events increases",
+            "increase cover",
+            "without underwriting",
+            "marriage",
+            "de facto relationship",
+            "birth of child",
+            "adoption",
+            "child starting school",
+            "mortgage increase",
+            "death of spouse",
+            "divorce",
+            "certified copy",
+            "evidence required"
+          ],
+          "guideHints": [
+            "Use for questions about increasing cover without underwriting.",
+            "Use for questions about qualifying life events and evidence required."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::additional-cover-options",
+        "title": "Additional cover options",
+        "sectionPath": "Additional cover options",
+        "level": 1,
+        "tocOrder": 15,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::total-and-permanent-disability-tpd-cover",
+          "sec::trauma-cover"
+        ],
+        "pdfPages": [
+          9
+        ],
+        "printedPages": [
+          16
+        ],
+        "pageRange": {
+          "end": 16,
+          "start": 16
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "tpd_cover",
+            "trauma_cover"
+          ],
+          "keywords": [
+            "additional cover",
+            "tpd cover",
+            "trauma cover"
+          ],
+          "guideHints": [
+            "Use for questions about optional additional cover types."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::total-and-permanent-disability-tpd-cover",
+        "title": "Total and Permanent Disability (TPD) cover",
+        "sectionPath": "Additional cover options > Total and Permanent Disability (TPD) cover",
+        "level": 2,
+        "tocOrder": 16,
+        "parentSectionId": "sec::additional-cover-options",
+        "childSectionIds": [],
+        "pdfPages": [
+          9,
+          10
+        ],
+        "printedPages": [
+          16,
+          17
+        ],
+        "pageRange": {
+          "end": 17,
+          "start": 16
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "tpd_cover",
+            "tpd_definition_any_occupation"
+          ],
+          "keywords": [
+            "tpd cover",
+            "total and permanent disability",
+            "lump sum benefit",
+            "any duties definition",
+            "employed",
+            "self-employed",
+            "heavy manual work",
+            "six months absence",
+            "injury or sickness",
+            "medical practitioner"
+          ],
+          "guideHints": [
+            "Use for questions about TPD cover eligibility and benefits.",
+            "Use for questions about the TPD definition and assessment process."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::trauma-cover",
+        "title": "Trauma cover",
+        "sectionPath": "Additional cover options > Trauma cover",
+        "level": 2,
+        "tocOrder": 17,
+        "parentSectionId": "sec::additional-cover-options",
+        "childSectionIds": [],
+        "pdfPages": [
+          10
+        ],
+        "printedPages": [
+          18,
+          19
+        ],
+        "pageRange": {
+          "end": 19,
+          "start": 18
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "trauma_cover",
+            "trauma_event",
+            "cancer",
+            "heart_attack",
+            "stroke",
+            "coma",
+            "chronic_kidney_failure"
+          ],
+          "keywords": [
+            "trauma cover",
+            "critical illness",
+            "lump sum benefit",
+            "trauma events",
+            "cancer",
+            "heart attack",
+            "stroke",
+            "coma",
+            "kidney failure",
+            "90 day waiting period",
+            "medical specialist"
+          ],
+          "guideHints": [
+            "Use for questions about Trauma cover and covered events.",
+            "Use for questions about specific trauma conditions and definitions."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::what-youre-not-covered-for",
+        "title": "What you're not covered for",
+        "sectionPath": "What you're not covered for",
+        "level": 1,
+        "tocOrder": 18,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          11
+        ],
+        "printedPages": [
+          20,
+          21
+        ],
+        "pageRange": {
+          "end": 21,
+          "start": 20
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "exclusion",
+            "exclusions",
+            "suicide_exclusion_period"
+          ],
+          "keywords": [
+            "exclusions",
+            "not covered",
+            "suicide",
+            "self-inflicted injury",
+            "criminal activity",
+            "unlawful act",
+            "imprisonment",
+            "war",
+            "riots",
+            "civil commotion",
+            "90 day exclusion",
+            "occupational exclusions",
+            "working above 10 metres",
+            "underground work",
+            "offshore work",
+            "explosives",
+            "armed forces"
+          ],
+          "guideHints": [
+            "Use for questions about what is not covered under the policy.",
+            "Use for questions about exclusions and limitations."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::benefit-indexation",
+        "title": "Benefit Indexation",
+        "sectionPath": "Benefit Indexation",
+        "level": 1,
+        "tocOrder": 19,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          12
+        ],
+        "printedPages": [
+          22,
+          23
+        ],
+        "pageRange": {
+          "end": 23,
+          "start": 22
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "benefit_indexation",
+            "cpi_indexation",
+            "indexation"
+          ],
+          "keywords": [
+            "benefit indexation",
+            "automatic increase",
+            "sum insured",
+            "inflation",
+            "cpi increase",
+            "policy anniversary",
+            "premium adjustment",
+            "remove indexation",
+            "add indexation",
+            "grace period"
+          ],
+          "guideHints": [
+            "Use for questions about automatic benefit increases.",
+            "Use for questions about how indexation works and premium impacts."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::aia-vitality",
+        "title": "AIA Vitality",
+        "sectionPath": "AIA Vitality",
+        "level": 1,
+        "tocOrder": 20,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::aia-vitality-eligibility-requirements",
+          "sec::when-you-will-no-longer-be-eligible-to-access-aia-vitality",
+          "sec::for-more-information",
+          "sec::aia-vitality-membership-contact-details"
+        ],
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          24,
+          25
+        ],
+        "pageRange": {
+          "end": 25,
+          "start": 24
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "aia vitality",
+            "health program",
+            "wellness program",
+            "vitality points",
+            "vitality status",
+            "premium discount",
+            "rewards",
+            "healthy lifestyle"
+          ],
+          "guideHints": [
+            "Use for questions about the AIA Vitality program.",
+            "Use for questions about health and wellness benefits."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::aia-vitality-eligibility-requirements",
+        "title": "AIA Vitality eligibility requirements",
+        "sectionPath": "AIA Vitality > AIA Vitality eligibility requirements",
+        "level": 2,
+        "tocOrder": 21,
+        "parentSectionId": "sec::aia-vitality",
+        "childSectionIds": [],
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          24
+        ],
+        "pageRange": {
+          "end": 24,
+          "start": 24
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "eligibility",
+            "annual premium",
+            "minimum premium",
+            "750 dollars",
+            "membership"
+          ],
+          "guideHints": [
+            "Use for questions about AIA Vitality eligibility criteria.",
+            "Use for questions about minimum premium requirements for AIA Vitality."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::when-you-will-no-longer-be-eligible-to-access-aia-vitality",
+        "title": "When you will no longer be eligible to access AIA Vitality",
+        "sectionPath": "AIA Vitality > When you will no longer be eligible to access AIA Vitality",
+        "level": 2,
+        "tocOrder": 22,
+        "parentSectionId": "sec::aia-vitality",
+        "childSectionIds": [],
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          24,
+          25
+        ],
+        "pageRange": {
+          "end": 25,
+          "start": 24
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "eligibility loss",
+            "premium below 750",
+            "cover ceases",
+            "expiry",
+            "cancellation",
+            "membership termination"
+          ],
+          "guideHints": [
+            "Use for questions about when AIA Vitality membership ends.",
+            "Use for questions about circumstances that terminate AIA Vitality access."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::for-more-information",
+        "title": "For more information",
+        "sectionPath": "AIA Vitality > For more information",
+        "level": 2,
+        "tocOrder": 23,
+        "parentSectionId": "sec::aia-vitality",
+        "childSectionIds": [],
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          25
+        ],
+        "pageRange": {
+          "end": 25,
+          "start": 25
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "terms and conditions",
+            "website",
+            "aiavitality.com.au",
+            "premium discounts",
+            "partner benefits"
+          ],
+          "guideHints": [
+            "Use for questions about where to find more AIA Vitality information."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::aia-vitality-membership-contact-details",
+        "title": "AIA Vitality Membership contact details:",
+        "sectionPath": "AIA Vitality > AIA Vitality Membership contact details:",
+        "level": 2,
+        "tocOrder": 24,
+        "parentSectionId": "sec::aia-vitality",
+        "childSectionIds": [],
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          25
+        ],
+        "pageRange": {
+          "end": 25,
+          "start": 25
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_contact_details"
+          ],
+          "keywords": [
+            "contact details",
+            "email",
+            "phone",
+            "mail",
+            "queries"
+          ],
+          "guideHints": [
+            "Use for questions about contacting AIA Vitality membership."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::how-the-claim-process-works",
+        "title": "How the claim process works",
+        "sectionPath": "How the claim process works",
+        "level": 1,
+        "tocOrder": 25,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::if-you-need-to-make-a-claim",
+          "sec::things-to-note",
+          "sec::who-receives-the-benefit"
+        ],
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26,
+          27
+        ],
+        "pageRange": {
+          "end": 27,
+          "start": 26
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "claims_process"
+          ],
+          "keywords": [
+            "claim process",
+            "making a claim"
+          ],
+          "guideHints": [
+            "Use for questions about the claims process."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::if-you-need-to-make-a-claim",
+        "title": "If you need to make a claim",
+        "sectionPath": "How the claim process works > If you need to make a claim",
+        "level": 2,
+        "tocOrder": 26,
+        "parentSectionId": "sec::how-the-claim-process-works",
+        "childSectionIds": [],
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26
+        ],
+        "pageRange": {
+          "end": 26,
+          "start": 26
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "claim_notification",
+            "claim_form"
+          ],
+          "keywords": [
+            "notify claim",
+            "claim form",
+            "contact details",
+            "phone",
+            "email",
+            "mail"
+          ],
+          "guideHints": [
+            "Use for questions about how to notify and submit a claim.",
+            "Use for questions about claim contact information."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::things-to-note",
+        "title": "Things to note",
+        "sectionPath": "How the claim process works > Things to note",
+        "level": 2,
+        "tocOrder": 27,
+        "parentSectionId": "sec::how-the-claim-process-works",
+        "childSectionIds": [],
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26
+        ],
+        "pageRange": {
+          "end": 26,
+          "start": 26
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "claim_assessment",
+            "medical_evidence",
+            "fraudulent_claim"
+          ],
+          "keywords": [
+            "claim assessment",
+            "medical evidence",
+            "medical practitioner",
+            "medical specialist",
+            "claim approval",
+            "benefit payment",
+            "policy lapse",
+            "fraudulent claim"
+          ],
+          "guideHints": [
+            "Use for questions about claim assessment requirements.",
+            "Use for questions about when claims will not be paid."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::who-receives-the-benefit",
+        "title": "Who receives the benefit?",
+        "sectionPath": "How the claim process works > Who receives the benefit?",
+        "level": 2,
+        "tocOrder": 28,
+        "parentSectionId": "sec::how-the-claim-process-works",
+        "childSectionIds": [],
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26,
+          27
+        ],
+        "pageRange": {
+          "end": 27,
+          "start": 26
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "beneficiary_role",
+            "benefit_payment_method",
+            "payment_of_benefits"
+          ],
+          "keywords": [
+            "benefit payment",
+            "beneficiary",
+            "estate",
+            "death benefit",
+            "terminal illness",
+            "tpd benefit",
+            "trauma benefit"
+          ],
+          "guideHints": [
+            "Use for questions about who receives benefit payments.",
+            "Use for questions about beneficiary nominations."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::premiums-and-charges",
+        "title": "Premiums and charges",
+        "sectionPath": "Premiums and charges",
+        "level": 1,
+        "tocOrder": 29,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::what-is-the-premium",
+          "sec::how-your-premium-is-calculated",
+          "sec::what-is-the-minimum-premium",
+          "sec::changes-to-your-premium-at-your-policy-anniversary",
+          "sec::premium-frequency-and-payment-method",
+          "sec::if-the-policy-premiums-arent-paid",
+          "sec::financial-hardship-assistance",
+          "sec::change-of-smoking-status",
+          "sec::changes-to-fees-and-charges",
+          "sec::disclosure-of-remuneration",
+          "sec::taxation-and-imposts"
+        ],
+        "pdfPages": [
+          15,
+          16
+        ],
+        "printedPages": [
+          28,
+          29,
+          30
+        ],
+        "pageRange": {
+          "end": 30,
+          "start": 28
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "premium",
+            "charges"
+          ],
+          "keywords": [
+            "premiums",
+            "charges",
+            "costs"
+          ],
+          "guideHints": [
+            "Use for questions about premiums and charges."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::what-is-the-premium",
+        "title": "What is the premium?",
+        "sectionPath": "Premiums and charges > What is the premium?",
+        "level": 2,
+        "tocOrder": 30,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ],
+        "pageRange": {
+          "end": 28,
+          "start": 28
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "premium",
+            "stamp_duty",
+            "taxation"
+          ],
+          "keywords": [
+            "premium",
+            "payment",
+            "maintain policy",
+            "government charges",
+            "stamp duty",
+            "taxes"
+          ],
+          "guideHints": [
+            "Use for questions about what the premium is.",
+            "Use for questions about premium components and charges."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::how-your-premium-is-calculated",
+        "title": "How your premium is calculated",
+        "sectionPath": "Premiums and charges > How your premium is calculated",
+        "level": 2,
+        "tocOrder": 31,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ],
+        "pageRange": {
+          "end": 28,
+          "start": 28
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "premium",
+            "smoker_status",
+            "premium_discount"
+          ],
+          "keywords": [
+            "premium calculation",
+            "cover level",
+            "benefit indexation",
+            "health history",
+            "age",
+            "gender",
+            "smoking status",
+            "discounts",
+            "occupation",
+            "employment",
+            "operating costs"
+          ],
+          "guideHints": [
+            "Use for questions about how premiums are calculated.",
+            "Use for questions about factors affecting premium amounts."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::what-is-the-minimum-premium",
+        "title": "What is the minimum premium?",
+        "sectionPath": "Premiums and charges > What is the minimum premium?",
+        "level": 2,
+        "tocOrder": 32,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ],
+        "pageRange": {
+          "end": 28,
+          "start": 28
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "minimum premium",
+            "180 per annum",
+            "cover level"
+          ],
+          "guideHints": [
+            "Use for questions about minimum premium requirements."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::changes-to-your-premium-at-your-policy-anniversary",
+        "title": "Changes to your premium at your Policy Anniversary",
+        "sectionPath": "Premiums and charges > Changes to your premium at your Policy Anniversary",
+        "level": 2,
+        "tocOrder": 33,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ],
+        "pageRange": {
+          "end": 28,
+          "start": 28
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_anniversary_date",
+            "benefit_indexation"
+          ],
+          "keywords": [
+            "premium changes",
+            "policy anniversary",
+            "age",
+            "sum insured increase",
+            "benefit indexation",
+            "guaranteed premium"
+          ],
+          "guideHints": [
+            "Use for questions about premium changes at policy anniversary.",
+            "Use for questions about guaranteed premium periods."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::premium-frequency-and-payment-method",
+        "title": "Premium frequency and payment method",
+        "sectionPath": "Premiums and charges > Premium frequency and payment method",
+        "level": 2,
+        "tocOrder": 34,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ],
+        "pageRange": {
+          "end": 29,
+          "start": 29
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "premium_frequency",
+            "premium_payment_method",
+            "direct_debit_request_service_agreement"
+          ],
+          "keywords": [
+            "payment frequency",
+            "fortnightly",
+            "monthly",
+            "annual",
+            "credit card",
+            "direct debit",
+            "bank account",
+            "direct debit request service agreement"
+          ],
+          "guideHints": [
+            "Use for questions about premium payment options.",
+            "Use for questions about payment frequency and methods."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::if-the-policy-premiums-arent-paid",
+        "title": "If the Policy premiums aren't paid",
+        "sectionPath": "Premiums and charges > If the Policy premiums aren't paid",
+        "level": 2,
+        "tocOrder": 35,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ],
+        "pageRange": {
+          "end": 29,
+          "start": 29
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_lapse",
+            "grace_period"
+          ],
+          "keywords": [
+            "non-payment",
+            "policy lapse",
+            "60 days",
+            "30 days",
+            "grace period",
+            "cover ceases"
+          ],
+          "guideHints": [
+            "Use for questions about what happens if premiums aren't paid.",
+            "Use for questions about policy lapse and grace periods."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::financial-hardship-assistance",
+        "title": "Financial hardship assistance",
+        "sectionPath": "Premiums and charges > Financial hardship assistance",
+        "level": 2,
+        "tocOrder": 36,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ],
+        "pageRange": {
+          "end": 29,
+          "start": 29
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "financial hardship",
+            "difficulty paying",
+            "support options",
+            "contact customer service"
+          ],
+          "guideHints": [
+            "Use for questions about financial hardship support."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::change-of-smoking-status",
+        "title": "Change of smoking status",
+        "sectionPath": "Premiums and charges > Change of smoking status",
+        "level": 2,
+        "tocOrder": 37,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ],
+        "pageRange": {
+          "end": 29,
+          "start": 29
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "smoker_status"
+          ],
+          "keywords": [
+            "smoking status",
+            "non-smoker",
+            "12 months",
+            "premium reduction",
+            "application required"
+          ],
+          "guideHints": [
+            "Use for questions about changing smoking status.",
+            "Use for questions about non-smoker premium rates."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::changes-to-fees-and-charges",
+        "title": "Changes to fees and charges",
+        "sectionPath": "Premiums and charges > Changes to fees and charges",
+        "level": 2,
+        "tocOrder": 38,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ],
+        "pageRange": {
+          "end": 29,
+          "start": 29
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "fee changes",
+            "premium changes",
+            "policy anniversary",
+            "legitimate business interests",
+            "cost increases",
+            "30 days notice"
+          ],
+          "guideHints": [
+            "Use for questions about changes to fees and charges.",
+            "Use for questions about notification of fee increases."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::disclosure-of-remuneration",
+        "title": "Disclosure of Remuneration",
+        "sectionPath": "Premiums and charges > Disclosure of Remuneration",
+        "level": 2,
+        "tocOrder": 39,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          30
+        ],
+        "pageRange": {
+          "end": 30,
+          "start": 30
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "commission"
+          ],
+          "keywords": [
+            "remuneration",
+            "payments",
+            "commonwealth bank",
+            "distributors",
+            "commercial arrangements",
+            "premiums"
+          ],
+          "guideHints": [
+            "Use for questions about payments to distributors.",
+            "Use for questions about commissions and remuneration."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::taxation-and-imposts",
+        "title": "Taxation and imposts",
+        "sectionPath": "Premiums and charges > Taxation and imposts",
+        "level": 2,
+        "tocOrder": 40,
+        "parentSectionId": "sec::premiums-and-charges",
+        "childSectionIds": [],
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          30
+        ],
+        "pageRange": {
+          "end": 30,
+          "start": 30
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "taxation"
+          ],
+          "keywords": [
+            "taxation",
+            "tax deductible",
+            "benefits not taxable",
+            "tax laws",
+            "individual circumstances",
+            "professional tax advice",
+            "government imposts"
+          ],
+          "guideHints": [
+            "Use for questions about tax treatment of premiums and benefits.",
+            "Use for questions about taxation and government charges."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::cancelling-or-changing-your-cover-or-personal-information",
+        "title": "Cancelling or changing your cover or personal information",
+        "sectionPath": "Cancelling or changing your cover or personal information",
+        "level": 1,
+        "tocOrder": 41,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::cancelling-decreasing-or-increasing-your-cover",
+          "sec::cover-reinstatement",
+          "sec::changing-your-personal-information"
+        ],
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ],
+        "pageRange": {
+          "end": 31,
+          "start": 31
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_cancellation_transaction",
+            "policy_change_transaction"
+          ],
+          "keywords": [
+            "cancelling cover",
+            "changing cover",
+            "personal information"
+          ],
+          "guideHints": [
+            "Use for questions about cancelling or changing cover."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::cancelling-decreasing-or-increasing-your-cover",
+        "title": "Cancelling, decreasing or increasing your cover",
+        "sectionPath": "Cancelling or changing your cover or personal information > Cancelling, decreasing or increasing your cover",
+        "level": 2,
+        "tocOrder": 42,
+        "parentSectionId": "sec::cancelling-or-changing-your-cover-or-personal-information",
+        "childSectionIds": [],
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ],
+        "pageRange": {
+          "end": 31,
+          "start": 31
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_cancellation_transaction",
+            "underwriting"
+          ],
+          "keywords": [
+            "cancel cover",
+            "decrease cover",
+            "increase cover",
+            "underwriting",
+            "maximum sum insured",
+            "minimum sum insured",
+            "premium refund",
+            "contact customer service"
+          ],
+          "guideHints": [
+            "Use for questions about cancelling, decreasing or increasing cover.",
+            "Use for questions about underwriting requirements for changes."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::cover-reinstatement",
+        "title": "Cover reinstatement",
+        "sectionPath": "Cancelling or changing your cover or personal information > Cover reinstatement",
+        "level": 2,
+        "tocOrder": 43,
+        "parentSectionId": "sec::cancelling-or-changing-your-cover-or-personal-information",
+        "childSectionIds": [],
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ],
+        "pageRange": {
+          "end": 31,
+          "start": 31
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "reinstatement",
+            "policy_reinstatement_date",
+            "policy_reinstatement_transaction"
+          ],
+          "keywords": [
+            "reinstatement",
+            "lapsed policy",
+            "30 days",
+            "underwriting",
+            "policy reinstatement date",
+            "claims not covered"
+          ],
+          "guideHints": [
+            "Use for questions about reinstating lapsed cover.",
+            "Use for questions about reinstatement requirements and timeframes."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::changing-your-personal-information",
+        "title": "Changing your personal information",
+        "sectionPath": "Cancelling or changing your cover or personal information > Changing your personal information",
+        "level": 2,
+        "tocOrder": 44,
+        "parentSectionId": "sec::cancelling-or-changing-your-cover-or-personal-information",
+        "childSectionIds": [],
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ],
+        "pageRange": {
+          "end": 31,
+          "start": 31
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "contact details",
+            "personal information",
+            "update details",
+            "email",
+            "phone"
+          ],
+          "guideHints": [
+            "Use for questions about updating personal information."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::how-your-policy-works",
+        "title": "How your Policy works",
+        "sectionPath": "How your Policy works",
+        "level": 1,
+        "tocOrder": 45,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::other-policy-terms-and-conditions"
+        ],
+        "pdfPages": [
+          17
+        ],
+        "printedPages": [
+          32,
+          33
+        ],
+        "pageRange": {
+          "end": 33,
+          "start": 32
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy"
+          ],
+          "keywords": [
+            "policy terms",
+            "policy conditions"
+          ],
+          "guideHints": [
+            "Use for questions about how the policy operates."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::other-policy-terms-and-conditions",
+        "title": "Other Policy terms and conditions",
+        "sectionPath": "How your Policy works > Other Policy terms and conditions",
+        "level": 2,
+        "tocOrder": 46,
+        "parentSectionId": "sec::how-your-policy-works",
+        "childSectionIds": [],
+        "pdfPages": [
+          17
+        ],
+        "printedPages": [
+          32,
+          33
+        ],
+        "pageRange": {
+          "end": 33,
+          "start": 32
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "benefit_limitations",
+            "governing_law",
+            "policy_improvements",
+            "economic_sanctions",
+            "statutory_fund"
+          ],
+          "keywords": [
+            "benefit limitations",
+            "applicable law",
+            "improvements",
+            "currency",
+            "economic sanctions",
+            "statutory fund",
+            "cover continues",
+            "changes to circumstances"
+          ],
+          "guideHints": [
+            "Use for questions about policy terms and conditions.",
+            "Use for questions about benefit limitations and legal matters."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::other-things-to-consider-risks",
+        "title": "Other things to consider (risks)",
+        "sectionPath": "Other things to consider (risks)",
+        "level": 1,
+        "tocOrder": 47,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          17
+        ],
+        "printedPages": [
+          33
+        ],
+        "pageRange": {
+          "end": 33,
+          "start": 33
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "significant_risks"
+          ],
+          "keywords": [
+            "risks",
+            "product suitability",
+            "cover amount",
+            "eligibility",
+            "premium changes",
+            "capacity to pay",
+            "existing cover"
+          ],
+          "guideHints": [
+            "Use for questions about risks associated with insurance.",
+            "Use for questions about considerations before purchasing cover."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::who-to-contact",
+        "title": "Who to contact",
+        "sectionPath": "Who to contact",
+        "level": 1,
+        "tocOrder": 48,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::for-enquiries-about-your-life-insurance-policy",
+          "sec::for-complaints",
+          "sec::you-can-contact-afca-at",
+          "sec::for-aia-vitality-membership-enquiries"
+        ],
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ],
+        "pageRange": {
+          "end": 34,
+          "start": 34
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_contact_details"
+          ],
+          "keywords": [
+            "contact details",
+            "enquiries",
+            "complaints",
+            "customer service"
+          ],
+          "guideHints": [
+            "Use for questions about contact information."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::for-enquiries-about-your-life-insurance-policy",
+        "title": "For enquiries about your Life Insurance Policy:",
+        "sectionPath": "Who to contact > For enquiries about your Life Insurance Policy:",
+        "level": 2,
+        "tocOrder": 49,
+        "parentSectionId": "sec::who-to-contact",
+        "childSectionIds": [],
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ],
+        "pageRange": {
+          "end": 34,
+          "start": 34
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "policy_contact_details"
+          ],
+          "keywords": [
+            "enquiries",
+            "customer service",
+            "email",
+            "mail",
+            "phone"
+          ],
+          "guideHints": [
+            "Use for questions about policy enquiry contact details."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::for-complaints",
+        "title": "For complaints:",
+        "sectionPath": "Who to contact > For complaints:",
+        "level": 2,
+        "tocOrder": 50,
+        "parentSectionId": "sec::who-to-contact",
+        "childSectionIds": [],
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ],
+        "pageRange": {
+          "end": 34,
+          "start": 34
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "complaints_process",
+            "dispute_resolution"
+          ],
+          "keywords": [
+            "complaints",
+            "complaints manager",
+            "internal dispute resolution",
+            "afca",
+            "external dispute resolution",
+            "30 days"
+          ],
+          "guideHints": [
+            "Use for questions about making complaints.",
+            "Use for questions about dispute resolution processes."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::you-can-contact-afca-at",
+        "title": "You can contact AFCA at:",
+        "sectionPath": "Who to contact > You can contact AFCA at:",
+        "level": 2,
+        "tocOrder": 51,
+        "parentSectionId": "sec::who-to-contact",
+        "childSectionIds": [],
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ],
+        "pageRange": {
+          "end": 34,
+          "start": 34
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "complaints_process"
+          ],
+          "keywords": [
+            "afca",
+            "australian financial complaints authority",
+            "phone",
+            "website",
+            "email",
+            "mail"
+          ],
+          "guideHints": [
+            "Use for questions about AFCA contact details."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::for-aia-vitality-membership-enquiries",
+        "title": "For AIA Vitality Membership enquiries:",
+        "sectionPath": "Who to contact > For AIA Vitality Membership enquiries:",
+        "level": 2,
+        "tocOrder": 52,
+        "parentSectionId": "sec::who-to-contact",
+        "childSectionIds": [],
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ],
+        "pageRange": {
+          "end": 34,
+          "start": 34
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "aia vitality",
+            "membership enquiries",
+            "email",
+            "website",
+            "mail",
+            "phone"
+          ],
+          "guideHints": [
+            "Use for questions about AIA Vitality membership contact details."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::your-information",
+        "title": "Your information",
+        "sectionPath": "Your information",
+        "level": 1,
+        "tocOrder": 53,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::your-duty-to-take-reasonable-care",
+          "sec::aia-australia-privacy-policy"
+        ],
+        "pdfPages": [
+          18,
+          19
+        ],
+        "printedPages": [
+          35,
+          36,
+          37,
+          38
+        ],
+        "pageRange": {
+          "end": 38,
+          "start": 35
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "duty_of_disclosure",
+            "privacy"
+          ],
+          "keywords": [
+            "personal information",
+            "duty of disclosure",
+            "privacy"
+          ],
+          "guideHints": [
+            "Use for questions about personal information and privacy."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::your-duty-to-take-reasonable-care",
+        "title": "Your duty to take reasonable care",
+        "sectionPath": "Your information > Your duty to take reasonable care",
+        "level": 2,
+        "tocOrder": 54,
+        "parentSectionId": "sec::your-information",
+        "childSectionIds": [],
+        "pdfPages": [
+          18,
+          19
+        ],
+        "printedPages": [
+          35,
+          36
+        ],
+        "pageRange": {
+          "end": 36,
+          "start": 35
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "duty_of_disclosure",
+            "underwriting"
+          ],
+          "keywords": [
+            "duty to take reasonable care",
+            "misrepresentation",
+            "false answer",
+            "underwriting",
+            "health questions",
+            "medical history",
+            "occupation",
+            "lifestyle",
+            "insurance contracts act",
+            "cover avoided",
+            "claim declined"
+          ],
+          "guideHints": [
+            "Use for questions about duty of disclosure requirements.",
+            "Use for questions about consequences of misrepresentation."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::aia-australia-privacy-policy",
+        "title": "AIA Australia Privacy Policy",
+        "sectionPath": "Your information > AIA Australia Privacy Policy",
+        "level": 2,
+        "tocOrder": 55,
+        "parentSectionId": "sec::your-information",
+        "childSectionIds": [],
+        "pdfPages": [
+          19
+        ],
+        "printedPages": [
+          36,
+          37,
+          38
+        ],
+        "pageRange": {
+          "end": 38,
+          "start": 36
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "privacy"
+          ],
+          "keywords": [
+            "privacy policy",
+            "personal information",
+            "sensitive information",
+            "collection",
+            "use",
+            "disclosure",
+            "third parties",
+            "overseas disclosure",
+            "access rights",
+            "correction rights",
+            "complaints"
+          ],
+          "guideHints": [
+            "Use for questions about privacy policy and personal information handling.",
+            "Use for questions about how personal information is collected and used."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::definitions",
+        "title": "Definitions",
+        "sectionPath": "Definitions",
+        "level": 1,
+        "tocOrder": 56,
+        "parentSectionId": null,
+        "childSectionIds": [],
+        "pdfPages": [
+          20,
+          21,
+          22
+        ],
+        "printedPages": [
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "pageRange": {
+          "end": 43,
+          "start": 39
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "definitions_section",
+            "cancer",
+            "chronic_kidney_failure",
+            "coma",
+            "coronary_artery_bypass_surgery",
+            "heart_attack",
+            "loss_of_hearing",
+            "loss_of_speech",
+            "medical_practitioner_role",
+            "medical_specialist",
+            "multiple_sclerosis",
+            "paralysis",
+            "pneumonectomy",
+            "policy",
+            "policy_anniversary_date",
+            "policy_commencement_date",
+            "policy_owner_role",
+            "policy_schedule",
+            "severe_burns",
+            "sickness",
+            "stroke",
+            "sum_insured",
+            "terminal_illness_benefit",
+            "tpd_definition_any_occupation",
+            "trauma_event"
+          ],
+          "keywords": [
+            "definitions",
+            "glossary",
+            "cancer",
+            "chronic kidney failure",
+            "coma",
+            "coronary artery bypass surgery",
+            "heart attack",
+            "injury",
+            "loss of hearing",
+            "loss of speech",
+            "medical practitioner",
+            "medical specialist",
+            "multiple sclerosis",
+            "paralysis",
+            "partner",
+            "pneumonectomy",
+            "policy",
+            "policy anniversary date",
+            "policy commencement date",
+            "policy owner",
+            "policy schedule",
+            "severe burns",
+            "sickness",
+            "stroke",
+            "sum insured",
+            "terminal illness",
+            "total and permanent disability",
+            "trauma event"
+          ],
+          "guideHints": [
+            "Use for questions about definitions of terms used in the policy.",
+            "Use for questions about medical condition definitions."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::direct-debit-request-service-agreement",
+        "title": "Direct Debit Request Service Agreement",
+        "sectionPath": "Direct Debit Request Service Agreement",
+        "level": 1,
+        "tocOrder": 57,
+        "parentSectionId": null,
+        "childSectionIds": [
+          "sec::definitions-2"
+        ],
+        "pdfPages": [
+          23,
+          24
+        ],
+        "printedPages": [
+          44,
+          45,
+          46,
+          47
+        ],
+        "pageRange": {
+          "end": 47,
+          "start": 44
+        },
+        "routingSignals": {
+          "canonicalTerms": [
+            "direct_debit_request_service_agreement"
+          ],
+          "keywords": [
+            "direct debit",
+            "service agreement",
+            "payment arrangement",
+            "account",
+            "financial institution",
+            "debit day",
+            "amendments",
+            "obligations",
+            "dispute",
+            "confidentiality",
+            "notice"
+          ],
+          "guideHints": [
+            "Use for questions about direct debit arrangements.",
+            "Use for questions about direct debit terms and conditions."
+          ]
+        }
+      },
+      {
+        "sectionId": "sec::definitions-2",
+        "title": "Definitions",
+        "sectionPath": "Direct Debit Request Service Agreement > Definitions",
+        "level": 2,
+        "tocOrder": 58,
+        "parentSectionId": "sec::direct-debit-request-service-agreement",
+        "childSectionIds": [],
+        "pdfPages": [
+          23
+        ],
+        "printedPages": [
+          44
+        ],
+        "pageRange": {
+          "end": 44,
+          "start": 44
+        },
+        "routingSignals": {
+          "canonicalTerms": [],
+          "keywords": [
+            "account",
+            "agreement",
+            "business day",
+            "debit day",
+            "debit payment",
+            "direct debit request",
+            "financial institution"
+          ],
+          "guideHints": [
+            "Use for questions about direct debit agreement definitions."
+          ]
+        }
+      }
+    ],
+    "toc": [
+      {
+        "tocId": "toc::how-this-product-disclosure-statement-and-policy-document-pds-works",
+        "sectionId": "sec::how-this-product-disclosure-statement-and-policy-document-pds-works",
+        "title": "How this Product Disclosure Statement and Policy Document (PDS) works",
+        "level": 1,
+        "order": 1,
+        "page": 2,
+        "pdfPages": [
+          2
+        ],
+        "printedPages": [
+          2
+        ]
+      },
+      {
+        "tocId": "toc::who-issues-your-policy",
+        "sectionId": "sec::who-issues-your-policy",
+        "title": "Who issues your policy?",
+        "level": 1,
+        "order": 2,
+        "page": 2,
+        "pdfPages": [
+          2
+        ],
+        "printedPages": [
+          2
+        ]
+      },
+      {
+        "tocId": "toc::issuing-cover",
+        "sectionId": "sec::issuing-cover",
+        "title": "Issuing cover",
+        "level": 1,
+        "order": 3,
+        "page": 3,
+        "pdfPages": [
+          2
+        ],
+        "printedPages": [
+          3
+        ]
+      },
+      {
+        "tocId": "toc::welcome-to-life-insurance-provided-by-aia-australia",
+        "sectionId": "sec::welcome-to-life-insurance-provided-by-aia-australia",
+        "title": "Welcome to Life Insurance provided by AIA Australia",
+        "level": 1,
+        "order": 4,
+        "page": 6,
+        "pdfPages": [
+          4
+        ],
+        "printedPages": [
+          6
+        ]
+      },
+      {
+        "tocId": "toc::why-choose-life-insurance-provided-by-aia-australia",
+        "sectionId": "sec::why-choose-life-insurance-provided-by-aia-australia",
+        "title": "Why choose Life Insurance provided by AIA Australia?",
+        "level": 1,
+        "order": 5,
+        "page": 6,
+        "pdfPages": [
+          4
+        ],
+        "printedPages": [
+          6
+        ]
+      },
+      {
+        "tocId": "toc::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "title": "Life Insurance overview",
+        "level": 1,
+        "order": 6,
+        "page": 7,
+        "pdfPages": [
+          4,
+          5
+        ],
+        "printedPages": [
+          7
+        ]
+      },
+      {
+        "tocId": "toc::applying-for-cover",
+        "sectionId": "sec::applying-for-cover",
+        "title": "Applying for cover",
+        "level": 1,
+        "order": 7,
+        "page": 10,
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ]
+      },
+      {
+        "tocId": "toc::eligibility-requirements",
+        "sectionId": "sec::eligibility-requirements",
+        "title": "Eligibility requirements",
+        "level": 2,
+        "order": 8,
+        "page": 10,
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ]
+      },
+      {
+        "tocId": "toc::application-process",
+        "sectionId": "sec::application-process",
+        "title": "Application process",
+        "level": 2,
+        "order": 9,
+        "page": 10,
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ]
+      },
+      {
+        "tocId": "toc::when-does-your-cover-start-and-stop",
+        "sectionId": "sec::when-does-your-cover-start-and-stop",
+        "title": "When does your cover start and stop?",
+        "level": 2,
+        "order": 10,
+        "page": 10,
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          10
+        ]
+      },
+      {
+        "tocId": "toc::if-you-change-your-mind-the-cooling-off-period",
+        "sectionId": "sec::if-you-change-your-mind-the-cooling-off-period",
+        "title": "If you change your mind - the cooling-off period",
+        "level": 2,
+        "order": 11,
+        "page": 11,
+        "pdfPages": [
+          6
+        ],
+        "printedPages": [
+          11
+        ]
+      },
+      {
+        "tocId": "toc::what-youre-covered-for",
+        "sectionId": "sec::what-youre-covered-for",
+        "title": "What you're covered for",
+        "level": 1,
+        "order": 12,
+        "page": 12,
+        "pdfPages": [
+          7
+        ],
+        "printedPages": [
+          12
+        ]
+      },
+      {
+        "tocId": "toc::main-benefit-life-cover",
+        "sectionId": "sec::main-benefit-life-cover",
+        "title": "Main benefit - Life cover",
+        "level": 2,
+        "order": 13,
+        "page": 12,
+        "pdfPages": [
+          7
+        ],
+        "printedPages": [
+          12
+        ]
+      },
+      {
+        "tocId": "toc::built-in-benefit-life-events-increases-benefit",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "title": "Built-in benefit - Life Events Increases benefit",
+        "level": 2,
+        "order": 14,
+        "page": 14,
+        "pdfPages": [
+          8
+        ],
+        "printedPages": [
+          14
+        ]
+      },
+      {
+        "tocId": "toc::additional-cover-options",
+        "sectionId": "sec::additional-cover-options",
+        "title": "Additional cover options",
+        "level": 1,
+        "order": 15,
+        "page": 16,
+        "pdfPages": [
+          9
+        ],
+        "printedPages": [
+          16
+        ]
+      },
+      {
+        "tocId": "toc::total-and-permanent-disability-tpd-cover",
+        "sectionId": "sec::total-and-permanent-disability-tpd-cover",
+        "title": "Total and Permanent Disability (TPD) cover",
+        "level": 2,
+        "order": 16,
+        "page": 16,
+        "pdfPages": [
+          9
+        ],
+        "printedPages": [
+          16
+        ]
+      },
+      {
+        "tocId": "toc::trauma-cover",
+        "sectionId": "sec::trauma-cover",
+        "title": "Trauma cover",
+        "level": 2,
+        "order": 17,
+        "page": 18,
+        "pdfPages": [
+          10
+        ],
+        "printedPages": [
+          18
+        ]
+      },
+      {
+        "tocId": "toc::what-youre-not-covered-for",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "title": "What you're not covered for",
+        "level": 1,
+        "order": 18,
+        "page": 20,
+        "pdfPages": [
+          11
+        ],
+        "printedPages": [
+          20
+        ]
+      },
+      {
+        "tocId": "toc::benefit-indexation",
+        "sectionId": "sec::benefit-indexation",
+        "title": "Benefit Indexation",
+        "level": 1,
+        "order": 19,
+        "page": 22,
+        "pdfPages": [
+          12
+        ],
+        "printedPages": [
+          22
+        ]
+      },
+      {
+        "tocId": "toc::aia-vitality",
+        "sectionId": "sec::aia-vitality",
+        "title": "AIA Vitality",
+        "level": 1,
+        "order": 20,
+        "page": 24,
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          24
+        ]
+      },
+      {
+        "tocId": "toc::aia-vitality-eligibility-requirements",
+        "sectionId": "sec::aia-vitality-eligibility-requirements",
+        "title": "AIA Vitality eligibility requirements",
+        "level": 2,
+        "order": 21,
+        "page": 24,
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          24
+        ]
+      },
+      {
+        "tocId": "toc::when-you-will-no-longer-be-eligible-to-access-aia-vitality",
+        "sectionId": "sec::when-you-will-no-longer-be-eligible-to-access-aia-vitality",
+        "title": "When you will no longer be eligible to access AIA Vitality",
+        "level": 2,
+        "order": 22,
+        "page": 24,
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          24
+        ]
+      },
+      {
+        "tocId": "toc::for-more-information",
+        "sectionId": "sec::for-more-information",
+        "title": "For more information",
+        "level": 2,
+        "order": 23,
+        "page": 25,
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          25
+        ]
+      },
+      {
+        "tocId": "toc::aia-vitality-membership-contact-details",
+        "sectionId": "sec::aia-vitality-membership-contact-details",
+        "title": "AIA Vitality Membership contact details:",
+        "level": 2,
+        "order": 24,
+        "page": 25,
+        "pdfPages": [
+          13
+        ],
+        "printedPages": [
+          25
+        ]
+      },
+      {
+        "tocId": "toc::how-the-claim-process-works",
+        "sectionId": "sec::how-the-claim-process-works",
+        "title": "How the claim process works",
+        "level": 1,
+        "order": 25,
+        "page": 26,
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26
+        ]
+      },
+      {
+        "tocId": "toc::if-you-need-to-make-a-claim",
+        "sectionId": "sec::if-you-need-to-make-a-claim",
+        "title": "If you need to make a claim",
+        "level": 2,
+        "order": 26,
+        "page": 26,
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26
+        ]
+      },
+      {
+        "tocId": "toc::things-to-note",
+        "sectionId": "sec::things-to-note",
+        "title": "Things to note",
+        "level": 2,
+        "order": 27,
+        "page": 26,
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26
+        ]
+      },
+      {
+        "tocId": "toc::who-receives-the-benefit",
+        "sectionId": "sec::who-receives-the-benefit",
+        "title": "Who receives the benefit?",
+        "level": 2,
+        "order": 28,
+        "page": 26,
+        "pdfPages": [
+          14
+        ],
+        "printedPages": [
+          26
+        ]
+      },
+      {
+        "tocId": "toc::premiums-and-charges",
+        "sectionId": "sec::premiums-and-charges",
+        "title": "Premiums and charges",
+        "level": 1,
+        "order": 29,
+        "page": 28,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ]
+      },
+      {
+        "tocId": "toc::what-is-the-premium",
+        "sectionId": "sec::what-is-the-premium",
+        "title": "What is the premium?",
+        "level": 2,
+        "order": 30,
+        "page": 28,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ]
+      },
+      {
+        "tocId": "toc::how-your-premium-is-calculated",
+        "sectionId": "sec::how-your-premium-is-calculated",
+        "title": "How your premium is calculated",
+        "level": 2,
+        "order": 31,
+        "page": 28,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ]
+      },
+      {
+        "tocId": "toc::what-is-the-minimum-premium",
+        "sectionId": "sec::what-is-the-minimum-premium",
+        "title": "What is the minimum premium?",
+        "level": 2,
+        "order": 32,
+        "page": 28,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ]
+      },
+      {
+        "tocId": "toc::changes-to-your-premium-at-your-policy-anniversary",
+        "sectionId": "sec::changes-to-your-premium-at-your-policy-anniversary",
+        "title": "Changes to your premium at your Policy Anniversary",
+        "level": 2,
+        "order": 33,
+        "page": 28,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          28
+        ]
+      },
+      {
+        "tocId": "toc::premium-frequency-and-payment-method",
+        "sectionId": "sec::premium-frequency-and-payment-method",
+        "title": "Premium frequency and payment method",
+        "level": 2,
+        "order": 34,
+        "page": 29,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ]
+      },
+      {
+        "tocId": "toc::if-the-policy-premiums-arent-paid",
+        "sectionId": "sec::if-the-policy-premiums-arent-paid",
+        "title": "If the Policy premiums aren't paid",
+        "level": 2,
+        "order": 35,
+        "page": 29,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ]
+      },
+      {
+        "tocId": "toc::financial-hardship-assistance",
+        "sectionId": "sec::financial-hardship-assistance",
+        "title": "Financial hardship assistance",
+        "level": 2,
+        "order": 36,
+        "page": 29,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ]
+      },
+      {
+        "tocId": "toc::change-of-smoking-status",
+        "sectionId": "sec::change-of-smoking-status",
+        "title": "Change of smoking status",
+        "level": 2,
+        "order": 37,
+        "page": 29,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ]
+      },
+      {
+        "tocId": "toc::changes-to-fees-and-charges",
+        "sectionId": "sec::changes-to-fees-and-charges",
+        "title": "Changes to fees and charges",
+        "level": 2,
+        "order": 38,
+        "page": 29,
+        "pdfPages": [
+          15
+        ],
+        "printedPages": [
+          29
+        ]
+      },
+      {
+        "tocId": "toc::disclosure-of-remuneration",
+        "sectionId": "sec::disclosure-of-remuneration",
+        "title": "Disclosure of Remuneration",
+        "level": 2,
+        "order": 39,
+        "page": 30,
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          30
+        ]
+      },
+      {
+        "tocId": "toc::taxation-and-imposts",
+        "sectionId": "sec::taxation-and-imposts",
+        "title": "Taxation and imposts",
+        "level": 2,
+        "order": 40,
+        "page": 30,
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          30
+        ]
+      },
+      {
+        "tocId": "toc::cancelling-or-changing-your-cover-or-personal-information",
+        "sectionId": "sec::cancelling-or-changing-your-cover-or-personal-information",
+        "title": "Cancelling or changing your cover or personal information",
+        "level": 1,
+        "order": 41,
+        "page": 31,
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ]
+      },
+      {
+        "tocId": "toc::cancelling-decreasing-or-increasing-your-cover",
+        "sectionId": "sec::cancelling-decreasing-or-increasing-your-cover",
+        "title": "Cancelling, decreasing or increasing your cover",
+        "level": 2,
+        "order": 42,
+        "page": 31,
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ]
+      },
+      {
+        "tocId": "toc::cover-reinstatement",
+        "sectionId": "sec::cover-reinstatement",
+        "title": "Cover reinstatement",
+        "level": 2,
+        "order": 43,
+        "page": 31,
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ]
+      },
+      {
+        "tocId": "toc::changing-your-personal-information",
+        "sectionId": "sec::changing-your-personal-information",
+        "title": "Changing your personal information",
+        "level": 2,
+        "order": 44,
+        "page": 31,
+        "pdfPages": [
+          16
+        ],
+        "printedPages": [
+          31
+        ]
+      },
+      {
+        "tocId": "toc::how-your-policy-works",
+        "sectionId": "sec::how-your-policy-works",
+        "title": "How your Policy works",
+        "level": 1,
+        "order": 45,
+        "page": 32,
+        "pdfPages": [
+          17
+        ],
+        "printedPages": [
+          32
+        ]
+      },
+      {
+        "tocId": "toc::other-policy-terms-and-conditions",
+        "sectionId": "sec::other-policy-terms-and-conditions",
+        "title": "Other Policy terms and conditions",
+        "level": 2,
+        "order": 46,
+        "page": 32,
+        "pdfPages": [
+          17
+        ],
+        "printedPages": [
+          32
+        ]
+      },
+      {
+        "tocId": "toc::other-things-to-consider-risks",
+        "sectionId": "sec::other-things-to-consider-risks",
+        "title": "Other things to consider (risks)",
+        "level": 1,
+        "order": 47,
+        "page": 33,
+        "pdfPages": [
+          17
+        ],
+        "printedPages": [
+          33
+        ]
+      },
+      {
+        "tocId": "toc::who-to-contact",
+        "sectionId": "sec::who-to-contact",
+        "title": "Who to contact",
+        "level": 1,
+        "order": 48,
+        "page": 34,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ]
+      },
+      {
+        "tocId": "toc::for-enquiries-about-your-life-insurance-policy",
+        "sectionId": "sec::for-enquiries-about-your-life-insurance-policy",
+        "title": "For enquiries about your Life Insurance Policy:",
+        "level": 2,
+        "order": 49,
+        "page": 34,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ]
+      },
+      {
+        "tocId": "toc::for-complaints",
+        "sectionId": "sec::for-complaints",
+        "title": "For complaints:",
+        "level": 2,
+        "order": 50,
+        "page": 34,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ]
+      },
+      {
+        "tocId": "toc::you-can-contact-afca-at",
+        "sectionId": "sec::you-can-contact-afca-at",
+        "title": "You can contact AFCA at:",
+        "level": 2,
+        "order": 51,
+        "page": 34,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ]
+      },
+      {
+        "tocId": "toc::for-aia-vitality-membership-enquiries",
+        "sectionId": "sec::for-aia-vitality-membership-enquiries",
+        "title": "For AIA Vitality Membership enquiries:",
+        "level": 2,
+        "order": 52,
+        "page": 34,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          34
+        ]
+      },
+      {
+        "tocId": "toc::your-information",
+        "sectionId": "sec::your-information",
+        "title": "Your information",
+        "level": 1,
+        "order": 53,
+        "page": 35,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          35
+        ]
+      },
+      {
+        "tocId": "toc::your-duty-to-take-reasonable-care",
+        "sectionId": "sec::your-duty-to-take-reasonable-care",
+        "title": "Your duty to take reasonable care",
+        "level": 2,
+        "order": 54,
+        "page": 35,
+        "pdfPages": [
+          18
+        ],
+        "printedPages": [
+          35
+        ]
+      },
+      {
+        "tocId": "toc::aia-australia-privacy-policy",
+        "sectionId": "sec::aia-australia-privacy-policy",
+        "title": "AIA Australia Privacy Policy",
+        "level": 2,
+        "order": 55,
+        "page": 36,
+        "pdfPages": [
+          19
+        ],
+        "printedPages": [
+          36
+        ]
+      },
+      {
+        "tocId": "toc::definitions",
+        "sectionId": "sec::definitions",
+        "title": "Definitions",
+        "level": 1,
+        "order": 56,
+        "page": 39,
+        "pdfPages": [
+          20,
+          21,
+          22
+        ],
+        "printedPages": [
+          39
+        ]
+      },
+      {
+        "tocId": "toc::direct-debit-request-service-agreement",
+        "sectionId": "sec::direct-debit-request-service-agreement",
+        "title": "Direct Debit Request Service Agreement",
+        "level": 1,
+        "order": 57,
+        "page": 44,
+        "pdfPages": [
+          23,
+          24
+        ],
+        "printedPages": [
+          44
+        ]
+      },
+      {
+        "tocId": "toc::definitions-2",
+        "sectionId": "sec::definitions-2",
+        "title": "Definitions",
+        "level": 2,
+        "order": 58,
+        "page": 44,
+        "pdfPages": [
+          23
+        ],
+        "printedPages": [
+          44
+        ]
+      }
+    ],
+    "categories": {
+      "structure_admin": [
+        "sec::how-this-product-disclosure-statement-and-policy-document-pds-works",
+        "sec::who-issues-your-policy",
+        "sec::issuing-cover",
+        "sec::how-your-policy-works",
+        "sec::other-policy-terms-and-conditions",
+        "sec::other-things-to-consider-risks",
+        "sec::who-to-contact",
+        "sec::for-enquiries-about-your-life-insurance-policy",
+        "sec::for-complaints",
+        "sec::you-can-contact-afca-at",
+        "sec::for-aia-vitality-membership-enquiries",
+        "sec::your-information",
+        "sec::your-duty-to-take-reasonable-care",
+        "sec::aia-australia-privacy-policy",
+        "sec::direct-debit-request-service-agreement",
+        "sec::definitions-2"
+      ],
+      "other": [
+        "sec::welcome-to-life-insurance-provided-by-aia-australia",
+        "sec::why-choose-life-insurance-provided-by-aia-australia",
+        "sec::life-insurance-overview",
+        "sec::applying-for-cover",
+        "sec::eligibility-requirements",
+        "sec::application-process",
+        "sec::when-does-your-cover-start-and-stop",
+        "sec::if-you-change-your-mind-the-cooling-off-period",
+        "sec::what-youre-covered-for",
+        "sec::cancelling-or-changing-your-cover-or-personal-information",
+        "sec::cancelling-decreasing-or-increasing-your-cover",
+        "sec::cover-reinstatement",
+        "sec::changing-your-personal-information"
+      ],
+      "cover_benefits": [
+        "sec::main-benefit-life-cover",
+        "sec::built-in-benefit-life-events-increases-benefit",
+        "sec::additional-cover-options",
+        "sec::total-and-permanent-disability-tpd-cover",
+        "sec::trauma-cover",
+        "sec::benefit-indexation"
+      ],
+      "exclusions": [
+        "sec::what-youre-not-covered-for"
+      ],
+      "vitality": [
+        "sec::aia-vitality",
+        "sec::aia-vitality-eligibility-requirements",
+        "sec::when-you-will-no-longer-be-eligible-to-access-aia-vitality",
+        "sec::for-more-information",
+        "sec::aia-vitality-membership-contact-details"
+      ],
+      "claims": [
+        "sec::how-the-claim-process-works",
+        "sec::if-you-need-to-make-a-claim",
+        "sec::things-to-note",
+        "sec::who-receives-the-benefit"
+      ],
+      "premiums": [
+        "sec::premiums-and-charges",
+        "sec::what-is-the-premium",
+        "sec::how-your-premium-is-calculated",
+        "sec::what-is-the-minimum-premium",
+        "sec::changes-to-your-premium-at-your-policy-anniversary",
+        "sec::premium-frequency-and-payment-method",
+        "sec::if-the-policy-premiums-arent-paid",
+        "sec::financial-hardship-assistance",
+        "sec::change-of-smoking-status",
+        "sec::changes-to-fees-and-charges",
+        "sec::disclosure-of-remuneration",
+        "sec::taxation-and-imposts"
+      ],
+      "definitions": [
+        "sec::definitions"
+      ]
+    },
+    "routing": {
+      "categoryRules": {
+        "structure_admin": [
+          "product disclosure statement",
+          "pds works",
+          "who issues",
+          "issuing cover",
+          "how your policy works",
+          "other things to consider",
+          "who to contact",
+          "your information",
+          "privacy",
+          "duty to take reasonable care",
+          "direct debit"
+        ],
+        "cover_benefits": [
+          "what you're covered",
+          "life cover",
+          "tpd",
+          "trauma",
+          "additional cover options",
+          "life events increases",
+          "benefit indexation"
+        ],
+        "exclusions": [
+          "not covered",
+          "exclusions"
+        ],
+        "claims": [
+          "claim"
+        ],
+        "premiums": [
+          "premium",
+          "charges",
+          "fees",
+          "taxation",
+          "imposts",
+          "smoking status",
+          "financial hardship"
+        ],
+        "vitality": [
+          "aia vitality"
+        ],
+        "definitions": [
+          "definitions"
+        ]
+      },
+      "defaultCategory": "other"
+    }
+  }
+}

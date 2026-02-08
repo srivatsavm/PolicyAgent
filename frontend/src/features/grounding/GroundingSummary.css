@@ -1,0 +1,90 @@
+.gs-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.gs-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 24px;
+}
+
+/* Stats Grid */
+.gs-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+/* Meta row */
+.gs-meta-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding: 10px 16px;
+  background: var(--gray-50);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+.gs-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--gray-500);
+}
+
+/* Sections */
+.gs-section {
+  margin-bottom: 28px;
+}
+.gs-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Health list */
+.gs-health-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.gs-health-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: box-shadow var(--transition);
+}
+.gs-health-row:hover {
+  box-shadow: var(--shadow-sm);
+}
+.gs-health-name {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--gray-700);
+  min-width: 180px;
+}
+.gs-health-detail {
+  flex: 1;
+  font-size: 0.82rem;
+  color: var(--gray-500);
+}
+
+/* Actions */
+.gs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

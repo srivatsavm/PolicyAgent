@@ -1,0 +1,1789 @@
+{
+  "type": "vocabulary_grounding_micro",
+  "description": "Micro vocabulary grounding for LLM query rewrite/decomposition (AIA Life Insurance PDS).",
+  "meta": {
+    "docId": "cmla-life-insurance-aia-2025-03",
+    "sourceFile": "AIA-life-insurance-pds.json",
+    "sourceSha256": "f0ffaf3378ab572594147da39274115c9cd020561a4de7e974314151f88f4c96",
+    "generatedAt": "2026-01-31T04:00:58Z",
+    "version": "3.0-micro",
+    "counts": {
+      "benefitNames": 13,
+      "optionNames": 1,
+      "canonicalTerms": 88,
+      "definitionTerms": 38,
+      "tables": 4,
+      "tableEntities": 35,
+      "synonyms": 57
+    },
+    "buildPolicy": {
+      "synonymSources": [
+        "definitions.term+aliases",
+        "tables.row0 entities",
+        "canonicalTerms underscore->space"
+      ],
+      "synonymLimitPerKey": 2
+    },
+    "embeddingPolicy": {
+      "enabled": true,
+      "use": "If no exact synonym_map hit, embed user term and match against embedding_anchors (policy-defined trauma events / key definitions)."
+    }
+  },
+  "data": {
+    "benefit_names": [
+      "Issuing cover",
+      "Applying for cover",
+      "When does your cover start and stop?",
+      "What you're covered for",
+      "Main benefit - Life cover",
+      "Built-in benefit - Life Events Increases benefit",
+      "Total and Permanent Disability (TPD) cover",
+      "Trauma cover",
+      "What you're not covered for",
+      "Who receives the benefit?",
+      "Cancelling or changing your cover or personal information",
+      "Cancelling, decreasing or increasing your cover",
+      "Cover reinstatement"
+    ],
+    "option_names": [
+      "Additional cover options"
+    ],
+    "canonical_terms": [
+      {
+        "canonicalTerm": "product_disclosure_statement",
+        "sectionIds": [
+          "sec::how-this-product-disclosure-statement-and-policy-document-pds-works"
+        ]
+      },
+      {
+        "canonicalTerm": "insurer",
+        "sectionIds": [
+          "sec::who-issues-your-policy"
+        ]
+      },
+      {
+        "canonicalTerm": "commission",
+        "sectionIds": [
+          "sec::disclosure-of-remuneration",
+          "sec::who-issues-your-policy"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_commencement_date",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::issuing-cover",
+          "sec::when-does-your-cover-start-and-stop"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_owner_role",
+        "sectionIds": [
+          "sec::applying-for-cover",
+          "sec::definitions",
+          "sec::issuing-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_schedule",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::issuing-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "premium",
+        "sectionIds": [
+          "sec::how-your-premium-is-calculated",
+          "sec::issuing-cover",
+          "sec::premiums-and-charges",
+          "sec::what-is-the-premium"
+        ]
+      },
+      {
+        "canonicalTerm": "application_form",
+        "sectionIds": [
+          "sec::application-process",
+          "sec::issuing-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "life_cover",
+        "sectionIds": [
+          "sec::life-insurance-overview",
+          "sec::main-benefit-life-cover",
+          "sec::welcome-to-life-insurance-provided-by-aia-australia",
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "trauma_benefit",
+        "sectionIds": [
+          "sec::welcome-to-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "tpd_benefit",
+        "sectionIds": [
+          "sec::welcome-to-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "tpd_cover",
+        "sectionIds": [
+          "sec::additional-cover-options",
+          "sec::life-insurance-overview",
+          "sec::total-and-permanent-disability-tpd-cover",
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "trauma_cover",
+        "sectionIds": [
+          "sec::additional-cover-options",
+          "sec::life-insurance-overview",
+          "sec::trauma-cover",
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "funeral_advance_benefit",
+        "sectionIds": [
+          "sec::main-benefit-life-cover",
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "premium_discount",
+        "sectionIds": [
+          "sec::how-your-premium-is-calculated",
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "partner_discount",
+        "sectionIds": [
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "income_protection",
+        "sectionIds": [
+          "sec::why-choose-life-insurance-provided-by-aia-australia"
+        ]
+      },
+      {
+        "canonicalTerm": "sum_insured",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::life-insurance-overview",
+          "sec::main-benefit-life-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "terminal_illness_benefit",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::life-insurance-overview",
+          "sec::main-benefit-life-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "final_expenses_benefit",
+        "sectionIds": [
+          "sec::life-insurance-overview"
+        ]
+      },
+      {
+        "canonicalTerm": "life_events_increase_benefit",
+        "sectionIds": [
+          "sec::built-in-benefit-life-events-increases-benefit",
+          "sec::life-insurance-overview"
+        ]
+      },
+      {
+        "canonicalTerm": "life_insured_role",
+        "sectionIds": [
+          "sec::applying-for-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "underwriting",
+        "sectionIds": [
+          "sec::application-process",
+          "sec::cancelling-decreasing-or-increasing-your-cover",
+          "sec::your-duty-to-take-reasonable-care"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_expiry_date",
+        "sectionIds": [
+          "sec::when-does-your-cover-start-and-stop"
+        ]
+      },
+      {
+        "canonicalTerm": "cover_start",
+        "sectionIds": [
+          "sec::when-does-your-cover-start-and-stop"
+        ]
+      },
+      {
+        "canonicalTerm": "cover_end",
+        "sectionIds": [
+          "sec::when-does-your-cover-start-and-stop"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_termination",
+        "sectionIds": [
+          "sec::when-does-your-cover-start-and-stop"
+        ]
+      },
+      {
+        "canonicalTerm": "cooling_off_period",
+        "sectionIds": [
+          "sec::if-you-change-your-mind-the-cooling-off-period"
+        ]
+      },
+      {
+        "canonicalTerm": "tpd_definition_any_occupation",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::total-and-permanent-disability-tpd-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "trauma_event",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::trauma-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "cancer",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::trauma-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "heart_attack",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::trauma-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "stroke",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::trauma-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "coma",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::trauma-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "chronic_kidney_failure",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::trauma-cover"
+        ]
+      },
+      {
+        "canonicalTerm": "exclusion",
+        "sectionIds": [
+          "sec::what-youre-not-covered-for"
+        ]
+      },
+      {
+        "canonicalTerm": "exclusions",
+        "sectionIds": [
+          "sec::what-youre-not-covered-for"
+        ]
+      },
+      {
+        "canonicalTerm": "suicide_exclusion_period",
+        "sectionIds": [
+          "sec::what-youre-not-covered-for"
+        ]
+      },
+      {
+        "canonicalTerm": "benefit_indexation",
+        "sectionIds": [
+          "sec::benefit-indexation",
+          "sec::changes-to-your-premium-at-your-policy-anniversary"
+        ]
+      },
+      {
+        "canonicalTerm": "cpi_indexation",
+        "sectionIds": [
+          "sec::benefit-indexation"
+        ]
+      },
+      {
+        "canonicalTerm": "indexation",
+        "sectionIds": [
+          "sec::benefit-indexation"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_contact_details",
+        "sectionIds": [
+          "sec::aia-vitality-membership-contact-details",
+          "sec::for-enquiries-about-your-life-insurance-policy",
+          "sec::who-to-contact"
+        ]
+      },
+      {
+        "canonicalTerm": "claims_process",
+        "sectionIds": [
+          "sec::how-the-claim-process-works"
+        ]
+      },
+      {
+        "canonicalTerm": "claim_notification",
+        "sectionIds": [
+          "sec::if-you-need-to-make-a-claim"
+        ]
+      },
+      {
+        "canonicalTerm": "claim_form",
+        "sectionIds": [
+          "sec::if-you-need-to-make-a-claim"
+        ]
+      },
+      {
+        "canonicalTerm": "claim_assessment",
+        "sectionIds": [
+          "sec::things-to-note"
+        ]
+      },
+      {
+        "canonicalTerm": "medical_evidence",
+        "sectionIds": [
+          "sec::things-to-note"
+        ]
+      },
+      {
+        "canonicalTerm": "fraudulent_claim",
+        "sectionIds": [
+          "sec::things-to-note"
+        ]
+      },
+      {
+        "canonicalTerm": "beneficiary_role",
+        "sectionIds": [
+          "sec::who-receives-the-benefit"
+        ]
+      },
+      {
+        "canonicalTerm": "benefit_payment_method",
+        "sectionIds": [
+          "sec::who-receives-the-benefit"
+        ]
+      },
+      {
+        "canonicalTerm": "payment_of_benefits",
+        "sectionIds": [
+          "sec::who-receives-the-benefit"
+        ]
+      },
+      {
+        "canonicalTerm": "charges",
+        "sectionIds": [
+          "sec::premiums-and-charges"
+        ]
+      },
+      {
+        "canonicalTerm": "stamp_duty",
+        "sectionIds": [
+          "sec::what-is-the-premium"
+        ]
+      },
+      {
+        "canonicalTerm": "taxation",
+        "sectionIds": [
+          "sec::taxation-and-imposts",
+          "sec::what-is-the-premium"
+        ]
+      },
+      {
+        "canonicalTerm": "smoker_status",
+        "sectionIds": [
+          "sec::change-of-smoking-status",
+          "sec::how-your-premium-is-calculated"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_anniversary_date",
+        "sectionIds": [
+          "sec::changes-to-your-premium-at-your-policy-anniversary",
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "premium_frequency",
+        "sectionIds": [
+          "sec::premium-frequency-and-payment-method"
+        ]
+      },
+      {
+        "canonicalTerm": "premium_payment_method",
+        "sectionIds": [
+          "sec::premium-frequency-and-payment-method"
+        ]
+      },
+      {
+        "canonicalTerm": "direct_debit_request_service_agreement",
+        "sectionIds": [
+          "sec::direct-debit-request-service-agreement",
+          "sec::premium-frequency-and-payment-method"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_lapse",
+        "sectionIds": [
+          "sec::if-the-policy-premiums-arent-paid"
+        ]
+      },
+      {
+        "canonicalTerm": "grace_period",
+        "sectionIds": [
+          "sec::if-the-policy-premiums-arent-paid"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_cancellation_transaction",
+        "sectionIds": [
+          "sec::cancelling-decreasing-or-increasing-your-cover",
+          "sec::cancelling-or-changing-your-cover-or-personal-information"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_change_transaction",
+        "sectionIds": [
+          "sec::cancelling-or-changing-your-cover-or-personal-information"
+        ]
+      },
+      {
+        "canonicalTerm": "reinstatement",
+        "sectionIds": [
+          "sec::cover-reinstatement"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_reinstatement_date",
+        "sectionIds": [
+          "sec::cover-reinstatement"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_reinstatement_transaction",
+        "sectionIds": [
+          "sec::cover-reinstatement"
+        ]
+      },
+      {
+        "canonicalTerm": "policy",
+        "sectionIds": [
+          "sec::definitions",
+          "sec::how-your-policy-works"
+        ]
+      },
+      {
+        "canonicalTerm": "benefit_limitations",
+        "sectionIds": [
+          "sec::other-policy-terms-and-conditions"
+        ]
+      },
+      {
+        "canonicalTerm": "governing_law",
+        "sectionIds": [
+          "sec::other-policy-terms-and-conditions"
+        ]
+      },
+      {
+        "canonicalTerm": "policy_improvements",
+        "sectionIds": [
+          "sec::other-policy-terms-and-conditions"
+        ]
+      },
+      {
+        "canonicalTerm": "economic_sanctions",
+        "sectionIds": [
+          "sec::other-policy-terms-and-conditions"
+        ]
+      },
+      {
+        "canonicalTerm": "statutory_fund",
+        "sectionIds": [
+          "sec::other-policy-terms-and-conditions"
+        ]
+      },
+      {
+        "canonicalTerm": "significant_risks",
+        "sectionIds": [
+          "sec::other-things-to-consider-risks"
+        ]
+      },
+      {
+        "canonicalTerm": "complaints_process",
+        "sectionIds": [
+          "sec::for-complaints",
+          "sec::you-can-contact-afca-at"
+        ]
+      },
+      {
+        "canonicalTerm": "dispute_resolution",
+        "sectionIds": [
+          "sec::for-complaints"
+        ]
+      },
+      {
+        "canonicalTerm": "duty_of_disclosure",
+        "sectionIds": [
+          "sec::your-duty-to-take-reasonable-care",
+          "sec::your-information"
+        ]
+      },
+      {
+        "canonicalTerm": "privacy",
+        "sectionIds": [
+          "sec::aia-australia-privacy-policy",
+          "sec::your-information"
+        ]
+      },
+      {
+        "canonicalTerm": "definitions_section",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "coronary_artery_bypass_surgery",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "loss_of_hearing",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "loss_of_speech",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "medical_practitioner_role",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "medical_specialist",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "multiple_sclerosis",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "paralysis",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "pneumonectomy",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "severe_burns",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      },
+      {
+        "canonicalTerm": "sickness",
+        "sectionIds": [
+          "sec::definitions"
+        ]
+      }
+    ],
+    "definition_terms": [
+      {
+        "term": "Cancer",
+        "termId": "term::cancer",
+        "aliases": []
+      },
+      {
+        "term": "Chronic Kidney Failure",
+        "termId": "term::chronic-kidney-failure",
+        "aliases": []
+      },
+      {
+        "term": "Coma",
+        "termId": "term::coma",
+        "aliases": []
+      },
+      {
+        "term": "Consumer Price Index Increase (CPI Increase)",
+        "termId": "term::consumer-price-index-increase-cpi-increase",
+        "aliases": [
+          "CPI Increase"
+        ]
+      },
+      {
+        "term": "Coronary Artery By-pass Surgery",
+        "termId": "term::coronary-artery-by-pass-surgery",
+        "aliases": []
+      },
+      {
+        "term": "Duties",
+        "termId": "term::duties",
+        "aliases": []
+      },
+      {
+        "term": "Employment/Employed",
+        "termId": "term::employment-employed",
+        "aliases": [
+          "Employment",
+          "Employed"
+        ]
+      },
+      {
+        "term": "Expiry Date",
+        "termId": "term::expiry-date",
+        "aliases": []
+      },
+      {
+        "term": "Heart Attack (Myocardial Infarction)",
+        "termId": "term::heart-attack-myocardial-infarction",
+        "aliases": [
+          "Myocardial Infarction"
+        ]
+      },
+      {
+        "term": "Injury",
+        "termId": "term::injury",
+        "aliases": []
+      },
+      {
+        "term": "Life Insured",
+        "termId": "term::life-insured",
+        "aliases": []
+      },
+      {
+        "term": "Loss of Hearing",
+        "termId": "term::loss-of-hearing",
+        "aliases": []
+      },
+      {
+        "term": "Loss of Speech",
+        "termId": "term::loss-of-speech",
+        "aliases": []
+      },
+      {
+        "term": "Medical Practitioner",
+        "termId": "term::medical-practitioner",
+        "aliases": []
+      },
+      {
+        "term": "Medical Specialist",
+        "termId": "term::medical-specialist",
+        "aliases": []
+      },
+      {
+        "term": "Multiple Sclerosis",
+        "termId": "term::multiple-sclerosis",
+        "aliases": []
+      },
+      {
+        "term": "Non-smoker",
+        "termId": "term::non-smoker",
+        "aliases": []
+      },
+      {
+        "term": "Original Life cover Sum Insured",
+        "termId": "term::original-life-cover-sum-insured",
+        "aliases": []
+      },
+      {
+        "term": "Paralysis",
+        "termId": "term::paralysis",
+        "aliases": [
+          "Diplegia",
+          "Hemiplegia",
+          "Paraplegia",
+          "Quadriplegia"
+        ]
+      },
+      {
+        "term": "Partner",
+        "termId": "term::partner",
+        "aliases": []
+      },
+      {
+        "term": "Personal Information",
+        "termId": "term::personal-information",
+        "aliases": []
+      },
+      {
+        "term": "Pneumonectomy",
+        "termId": "term::pneumonectomy",
+        "aliases": []
+      },
+      {
+        "term": "Policy",
+        "termId": "term::policy",
+        "aliases": []
+      },
+      {
+        "term": "Policy Anniversary Date",
+        "termId": "term::policy-anniversary-date",
+        "aliases": []
+      },
+      {
+        "term": "Policy Commencement Date",
+        "termId": "term::policy-commencement-date",
+        "aliases": []
+      },
+      {
+        "term": "Policy Owner",
+        "termId": "term::policy-owner",
+        "aliases": []
+      },
+      {
+        "term": "Policy Reinstatement Date",
+        "termId": "term::policy-reinstatement-date",
+        "aliases": []
+      },
+      {
+        "term": "Policy Schedule",
+        "termId": "term::policy-schedule",
+        "aliases": []
+      },
+      {
+        "term": "Relative",
+        "termId": "term::relative",
+        "aliases": []
+      },
+      {
+        "term": "Self-Employed/Self-Employment",
+        "termId": "term::self-employed-self-employment",
+        "aliases": [
+          "Self-Employed",
+          "Self-Employment"
+        ]
+      },
+      {
+        "term": "Severe Burns",
+        "termId": "term::severe-burns",
+        "aliases": []
+      },
+      {
+        "term": "Sickness",
+        "termId": "term::sickness",
+        "aliases": []
+      },
+      {
+        "term": "Stroke",
+        "termId": "term::stroke",
+        "aliases": []
+      },
+      {
+        "term": "Sum Insured",
+        "termId": "term::sum-insured",
+        "aliases": []
+      },
+      {
+        "term": "Terminal Illness",
+        "termId": "term::terminal-illness",
+        "aliases": []
+      },
+      {
+        "term": "Total and Permanent Disability (Any Duties)",
+        "termId": "term::total-and-permanent-disability-any-duties",
+        "aliases": []
+      },
+      {
+        "term": "Totally and Permanently Disabled",
+        "termId": "term::totally-and-permanently-disabled",
+        "aliases": []
+      },
+      {
+        "term": "Trauma Event",
+        "termId": "term::trauma-event",
+        "aliases": []
+      }
+    ],
+    "table_catalog": [
+      {
+        "tableId": "tbl::life-insurance-overview",
+        "title": "Life insurance overview table",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule"
+      },
+      {
+        "tableId": "tbl::life-events-evidence-requirements",
+        "title": null,
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility"
+      },
+      {
+        "tableId": "tbl::trauma-events",
+        "title": "Trauma Events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule"
+      },
+      {
+        "tableId": "tbl::exclusions",
+        "title": null,
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions"
+      }
+    ],
+    "table_entity_index": [
+      {
+        "entity": "a Trauma Event suffered within the first 90 days from the Policy Commencement Date or Policy Reinstatement Date or, where there is a requested increase in the Sum Insured, from the date of that increase on the increase amount only.",
+        "tableId": "tbl::exclusions",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions",
+        "confidence": 0.9
+      },
+      {
+        "entity": "any death, disability or Trauma Event caused as a result of you engaging in any criminal activity or any unlawful act or whilst imprisoned, resulting from your imprisonment.",
+        "tableId": "tbl::exclusions",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions",
+        "confidence": 0.9
+      },
+      {
+        "entity": "any death, disability or Trauma Event caused by war (whether declared or not*), riots or civil commotion.",
+        "tableId": "tbl::exclusions",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions",
+        "confidence": 0.9
+      },
+      {
+        "entity": "any death, Injury or Sickness arising as a result of you engaging in the following activities in the course of your occupation where such activities constitute Duties of your occupation: - working above 10 metres from the ground; - working underground; - working offshore; - underwater diving; - working with explosives; - working as a professional sportsperson or coach; or - employment in the armed forces*.",
+        "tableId": "tbl::exclusions",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions",
+        "confidence": 0.9
+      },
+      {
+        "entity": "death resulting from suicide or a deliberately self-inflicted Injury or Sickness in the first 13 months from the Policy Commencement Date, Policy Reinstatement Date or, where there is a requested increase in the Sum Insured, from the date of that increase on the increase amount.",
+        "tableId": "tbl::exclusions",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions",
+        "confidence": 0.9
+      },
+      {
+        "entity": "disability caused or accelerated by, or a Trauma Event suffered as a result of, any deliberately self-inflicted Injury or Sickness, including attempted suicide.",
+        "tableId": "tbl::exclusions",
+        "sectionId": "sec::what-youre-not-covered-for",
+        "intentHint": "exclusions",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Divorce",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Marriage",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Start of a De facto relationship",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "The birth or legal adoption of a child",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "The Death of your spouse or De facto spouse",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "You take up or increase a mortgage on your primary residence",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Your dependent child's first day at compulsorily primary or secondary school",
+        "tableId": "tbl::life-events-evidence-requirements",
+        "sectionId": "sec::built-in-benefit-life-events-increases-benefit",
+        "intentHint": "eligibility",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Age at entry",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Built-in benefits",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Description",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Eligibility",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Expiry age of cover - Benefit ceases at the Policy Anniversary Date after ages shown in this table",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Maximum Sum Insured at Policy Commencement Date - Age 18 to 45",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Maximum Sum Insured at Policy Commencement Date - Age 46 to 54",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Maximum Sum Insured at Policy Commencement Date - Age 55 to 59",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Maximum Sum Insured at Policy Commencement Date - Age 60 to 65",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Minimum Sum Insured",
+        "tableId": "tbl::life-insurance-overview",
+        "sectionId": "sec::life-insurance-overview",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Cancer",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Chronic Kidney Failure",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Coma",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Coronary Artery Bypass Surgery",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Heart Attack",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Loss of Hearing",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Loss of Speech",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Multiple Sclerosis",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Paralysis",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Pneumonectomy",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Severe Burns",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      },
+      {
+        "entity": "Stroke",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover",
+        "intentHint": "benefit_schedule",
+        "confidence": 0.9
+      }
+    ],
+    "synonym_map": {
+      "cancer": [
+        {
+          "targetType": "definition",
+          "target": "term::cancer",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "chronic kidney failure": [
+        {
+          "targetType": "definition",
+          "target": "term::chronic-kidney-failure",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "coma": [
+        {
+          "targetType": "definition",
+          "target": "term::coma",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "consumer price index increase": [
+        {
+          "targetType": "definition",
+          "target": "term::consumer-price-index-increase-cpi-increase",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "cpi increase": [
+        {
+          "targetType": "definition",
+          "target": "term::consumer-price-index-increase-cpi-increase",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "coronary artery by-pass surgery": [
+        {
+          "targetType": "definition",
+          "target": "term::coronary-artery-by-pass-surgery",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "duties": [
+        {
+          "targetType": "definition",
+          "target": "term::duties",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "employment/employed": [
+        {
+          "targetType": "definition",
+          "target": "term::employment-employed",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "employment": [
+        {
+          "targetType": "definition",
+          "target": "term::employment-employed",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "employed": [
+        {
+          "targetType": "definition",
+          "target": "term::employment-employed",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "expiry date": [
+        {
+          "targetType": "definition",
+          "target": "term::expiry-date",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "heart attack": [
+        {
+          "targetType": "definition",
+          "target": "term::heart-attack-myocardial-infarction",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "myocardial infarction": [
+        {
+          "targetType": "definition",
+          "target": "term::heart-attack-myocardial-infarction",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "injury": [
+        {
+          "targetType": "definition",
+          "target": "term::injury",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "life insured": [
+        {
+          "targetType": "definition",
+          "target": "term::life-insured",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "loss of hearing": [
+        {
+          "targetType": "definition",
+          "target": "term::loss-of-hearing",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "loss of speech": [
+        {
+          "targetType": "definition",
+          "target": "term::loss-of-speech",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "medical practitioner": [
+        {
+          "targetType": "definition",
+          "target": "term::medical-practitioner",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "medical specialist": [
+        {
+          "targetType": "definition",
+          "target": "term::medical-specialist",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "medical_specialist",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "multiple sclerosis": [
+        {
+          "targetType": "definition",
+          "target": "term::multiple-sclerosis",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "non-smoker": [
+        {
+          "targetType": "definition",
+          "target": "term::non-smoker",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "original life cover sum insured": [
+        {
+          "targetType": "definition",
+          "target": "term::original-life-cover-sum-insured",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "paralysis": [
+        {
+          "targetType": "definition",
+          "target": "term::paralysis",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "diplegia": [
+        {
+          "targetType": "definition",
+          "target": "term::paralysis",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "hemiplegia": [
+        {
+          "targetType": "definition",
+          "target": "term::paralysis",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "paraplegia": [
+        {
+          "targetType": "definition",
+          "target": "term::paralysis",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "quadriplegia": [
+        {
+          "targetType": "definition",
+          "target": "term::paralysis",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "partner": [
+        {
+          "targetType": "definition",
+          "target": "term::partner",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "personal information": [
+        {
+          "targetType": "definition",
+          "target": "term::personal-information",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "pneumonectomy": [
+        {
+          "targetType": "definition",
+          "target": "term::pneumonectomy",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "policy": [
+        {
+          "targetType": "definition",
+          "target": "term::policy",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "policy",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "policy anniversary date": [
+        {
+          "targetType": "definition",
+          "target": "term::policy-anniversary-date",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "policy_anniversary_date",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "policy commencement date": [
+        {
+          "targetType": "definition",
+          "target": "term::policy-commencement-date",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "policy_commencement_date",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "policy owner": [
+        {
+          "targetType": "definition",
+          "target": "term::policy-owner",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "policy reinstatement date": [
+        {
+          "targetType": "definition",
+          "target": "term::policy-reinstatement-date",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "policy_reinstatement_date",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "policy schedule": [
+        {
+          "targetType": "definition",
+          "target": "term::policy-schedule",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "policy_schedule",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "relative": [
+        {
+          "targetType": "definition",
+          "target": "term::relative",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "self-employed/self-employment": [
+        {
+          "targetType": "definition",
+          "target": "term::self-employed-self-employment",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "self-employed": [
+        {
+          "targetType": "definition",
+          "target": "term::self-employed-self-employment",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "self-employment": [
+        {
+          "targetType": "definition",
+          "target": "term::self-employed-self-employment",
+          "intentHint": "definition_lookup",
+          "confidence": 0.9
+        }
+      ],
+      "severe burns": [
+        {
+          "targetType": "definition",
+          "target": "term::severe-burns",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "sickness": [
+        {
+          "targetType": "definition",
+          "target": "term::sickness",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "sickness",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "stroke": [
+        {
+          "targetType": "definition",
+          "target": "term::stroke",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        }
+      ],
+      "sum insured": [
+        {
+          "targetType": "definition",
+          "target": "term::sum-insured",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "sum_insured",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "terminal illness": [
+        {
+          "targetType": "definition",
+          "target": "term::terminal-illness",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "total and permanent disability": [
+        {
+          "targetType": "definition",
+          "target": "term::total-and-permanent-disability-any-duties",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "totally and permanently disabled": [
+        {
+          "targetType": "definition",
+          "target": "term::totally-and-permanently-disabled",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        }
+      ],
+      "trauma event": [
+        {
+          "targetType": "definition",
+          "target": "term::trauma-event",
+          "intentHint": "definition_lookup",
+          "confidence": 0.95
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "trauma_event",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "coronary artery bypass surgery": [
+        {
+          "targetType": "table",
+          "target": "tbl::trauma-events",
+          "intentHint": "benefit_schedule",
+          "confidence": 0.85
+        },
+        {
+          "targetType": "canonicalTerm",
+          "target": "coronary_artery_bypass_surgery",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "premium": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "premium",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "life cover": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "life_cover",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "tpd cover": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "tpd_cover",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "trauma cover": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "trauma_cover",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "cooling off period": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "cooling_off_period",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "exclusions": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "exclusions",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "benefit indexation": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "benefit_indexation",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ],
+      "charges": [
+        {
+          "targetType": "canonicalTerm",
+          "target": "charges",
+          "intentHint": "general",
+          "confidence": 0.75
+        }
+      ]
+    },
+    "intent_hints": {
+      "definition_lookup": "Meaning of a defined term / medical definition.",
+      "benefit_schedule": "Covered benefits, amounts, eligibility, events, cover limits.",
+      "eligibility": "Eligibility criteria or evidence required.",
+      "exclusions": "Not covered / exclusions.",
+      "claims_process": "How to claim / claim assessment / who gets paid.",
+      "premiums": "Premiums/fees/charges/tax/discounts/indexation impacts.",
+      "navigation": "Where in the PDS to find content.",
+      "general": "General enquiry."
+    },
+    "embedding_anchors": [
+      {
+        "label": "cancer",
+        "type": "trauma_event",
+        "termId": "term::cancer",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "chronic kidney failure",
+        "type": "trauma_event",
+        "termId": "term::chronic-kidney-failure",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "coma",
+        "type": "trauma_event",
+        "termId": "term::coma",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "coronary artery bypass surgery",
+        "type": "trauma_event",
+        "termId": null,
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "heart attack",
+        "type": "trauma_event",
+        "termId": "term::heart-attack-myocardial-infarction",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "loss of hearing",
+        "type": "trauma_event",
+        "termId": "term::loss-of-hearing",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "loss of speech",
+        "type": "trauma_event",
+        "termId": "term::loss-of-speech",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "multiple sclerosis",
+        "type": "trauma_event",
+        "termId": "term::multiple-sclerosis",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "paralysis",
+        "type": "trauma_event",
+        "termId": "term::paralysis",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "pneumonectomy",
+        "type": "trauma_event",
+        "termId": "term::pneumonectomy",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "severe burns",
+        "type": "trauma_event",
+        "termId": "term::severe-burns",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      },
+      {
+        "label": "stroke",
+        "type": "trauma_event",
+        "termId": "term::stroke",
+        "tableId": "tbl::trauma-events",
+        "sectionId": "sec::trauma-cover"
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+.gl-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--bg-body);
+}
+
+/* Header */
+.gl-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.gl-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  color: var(--gray-600);
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.gl-back:hover {
+  background: var(--gray-50);
+  border-color: var(--gray-300);
+  color: var(--gray-800);
+}
+.gl-header-center {
+  flex: 1;
+  min-width: 0;
+}
+.gl-doc-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gray-800);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gl-doc-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+  font-size: 0.78rem;
+}
+.gl-doc-issuer { color: var(--gray-500); }
+.gl-dot { color: var(--gray-300); }
+.gl-meta-text { color: var(--gray-400); }
+
+/* Tabs */
+.gl-tabs {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  overflow-x: auto;
+}
+.gl-tabs-inner {
+  display: flex;
+  gap: 0;
+  min-width: max-content;
+}
+.gl-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--gray-500);
+  border-bottom: 2px solid transparent;
+  transition: all var(--transition);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.gl-tab:hover {
+  color: var(--gray-700);
+  background: var(--gray-50);
+}
+.gl-tab-active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  font-weight: 600;
+}
+.gl-tab-active:hover {
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+/* Content */
+.gl-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* Scrollbar for tabs */
+.gl-tabs::-webkit-scrollbar {
+  height: 3px;
+}
+.gl-tabs::-webkit-scrollbar-thumb {
+  background: var(--gray-200);
+  border-radius: 3px;
+}

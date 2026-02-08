@@ -1,0 +1,55 @@
+.jv-container {
+  font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  background: var(--gray-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 8px;
+  overflow: auto;
+  max-height: 600px;
+}
+.jv-row {
+  white-space: nowrap;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+.jv-collapsible {
+  cursor: pointer;
+}
+.jv-collapsible:hover {
+  background: var(--gray-100);
+}
+.jv-toggle {
+  display: inline-block;
+  width: 16px;
+  color: var(--gray-400);
+  font-size: 0.75rem;
+}
+.jv-key {
+  color: #0550ae;
+  font-weight: 500;
+}
+.jv-string {
+  color: #0a3069;
+}
+.jv-number {
+  color: #0550ae;
+  font-weight: 600;
+}
+.jv-bool {
+  color: #cf222e;
+  font-weight: 600;
+}
+.jv-null {
+  color: var(--gray-400);
+  font-style: italic;
+}
+.jv-bracket {
+  color: var(--gray-500);
+}
+.jv-ellipsis {
+  color: var(--gray-400);
+  font-style: italic;
+  margin: 0 4px;
+}

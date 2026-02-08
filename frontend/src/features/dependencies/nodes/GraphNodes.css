@@ -1,0 +1,110 @@
+/* ═══════════════════════════════════════════
+   Shared styles for all custom graph nodes
+   ═══════════════════════════════════════════ */
+
+/* Base node styles */
+.gn-section,
+.gn-table,
+.gn-formula,
+.gn-definition {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: white;
+  font-size: 0.78rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  min-width: 140px;
+  max-width: 260px;
+  transition: box-shadow 0.15s ease;
+}
+.gn-section:hover,
+.gn-table:hover,
+.gn-formula:hover,
+.gn-definition:hover {
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Section node */
+.gn-section {
+  border-left: 3px solid #6366f1;
+  min-width: 180px;
+}
+.gn-section-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
+  color: #6366f1;
+  margin-bottom: 4px;
+}
+.gn-section-level {
+  font-weight: 700;
+  background: #EDE9FE;
+  padding: 0 5px;
+  border-radius: 3px;
+}
+.gn-section-pages {
+  color: #94a3b8;
+  margin-left: auto;
+  font-size: 0.65rem;
+}
+.gn-section-title {
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* Table node */
+.gn-table {
+  border: 1.5px solid #f59e0b;
+  background: #FFFBEB;
+}
+
+/* Formula node */
+.gn-formula {
+  border: 1.5px solid #10b981;
+  background: #ECFDF5;
+}
+
+/* Definition node */
+.gn-definition {
+  border: 1.5px dashed #8b5cf6;
+  background: #F5F3FF;
+}
+
+/* Node headers */
+.gn-node-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  letter-spacing: 0.03em;
+}
+.gn-header-amber { color: #d97706; }
+.gn-header-green { color: #059669; }
+.gn-header-purple { color: #7c3aed; }
+
+.gn-node-title {
+  font-weight: 600;
+  color: #334155;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Handle */
+.gn-handle {
+  width: 6px !important;
+  height: 6px !important;
+  background: #94a3b8 !important;
+  border: 1px solid white !important;
+}

@@ -1,0 +1,549 @@
+{
+  "name": "policy-knowledge-v1",
+  "description": "Policy knowledge index for sections, definitions, tables, formulas, and TOC. Single-index, type-discriminated, supports hybrid + semantic + vector retrieval.",
+  "fields": [
+    {
+      "name": "id",
+      "type": "Edm.String",
+      "key": true,
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+
+    {
+      "name": "docId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "normalizer": "lc_normalizer"
+    },
+    {
+      "name": "type",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword",
+      "normalizer": "lc_normalizer"
+    },
+
+    {
+      "name": "title",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "sectionId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "parentSectionId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "sectionPath",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "tocId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "level",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true
+    },
+    {
+      "name": "order",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true
+    },
+
+    {
+      "name": "pdfPages",
+      "type": "Collection(Edm.Int32)",
+      "searchable": false,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true
+    },
+    {
+      "name": "printedPages",
+      "type": "Collection(Edm.Int32)",
+      "searchable": false,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true
+    },
+
+    {
+      "name": "pageRangeStart",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true
+    },
+    {
+      "name": "pageRangeEnd",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true
+    },
+
+    {
+      "name": "keywords",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+    {
+      "name": "canonicalTerms",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "guideHints",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "term",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text",
+      "normalizer": "lc_normalizer"
+    },
+    {
+      "name": "termId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "aliases",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": true,
+      "sortable": false,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+    {
+      "name": "definitionText",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "tableId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "tableHeaders",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+    {
+      "name": "tableRowsText",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "formulaId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "formulaText",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+    {
+      "name": "formulaContext",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+    {
+      "name": "variablesText",
+      "type": "Collection(Edm.String)",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "content",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "chunkId",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+    {
+      "name": "chunkIndex",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true
+    },
+
+    {
+      "name": "allText",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "policy_text"
+    },
+
+    {
+      "name": "sourceFile",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true,
+      "retrievable": true,
+      "stored": true,
+      "normalizer": "lc_normalizer"
+    },
+    {
+      "name": "sourceHash",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": true,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": true,
+      "stored": true,
+      "analyzer": "keyword"
+    },
+
+    {
+      "name": "rawJson",
+      "type": "Edm.String",
+      "searchable": false,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": false,
+      "stored": false
+    },
+
+    {
+      "name": "allTextVector",
+      "type": "Collection(Edm.Single)",
+      "searchable": true,
+      "filterable": false,
+      "sortable": false,
+      "facetable": false,
+      "retrievable": false,
+      "stored": false,
+      "dimensions": 3072,
+      "vectorSearchProfile": "vs-policy-text"
+    }
+  ],
+
+  "suggesters": [
+    {
+      "name": "sg",
+      "searchMode": "analyzingInfixMatching",
+      "sourceFields": [ "title", "term", "sectionPath", "keywords", "canonicalTerms" ]
+    }
+  ],
+
+  "analyzers": [
+    {
+      "@odata.type": "#Microsoft.Azure.Search.CustomAnalyzer",
+      "name": "policy_text",
+      "tokenizer": "standard_v2",
+      "charFilters": [ "html_strip" ],
+      "tokenFilters": [ "lowercase", "asciifolding", "policy_stop_en", "kstem" ]
+    }
+  ],
+
+  "tokenFilters": [
+    {
+      "@odata.type": "#Microsoft.Azure.Search.StopwordsTokenFilter",
+      "name": "policy_stop_en",
+      "stopwordsList": "english"
+    }
+  ],
+
+  "normalizers": [
+    {
+      "@odata.type": "#Microsoft.Azure.Search.CustomNormalizer",
+      "name": "lc_normalizer",
+      "charFilters": [],
+      "tokenFilters": [ "lowercase", "asciifolding" ]
+    }
+  ],
+
+  "scoringProfiles": [
+    {
+      "name": "policyBoost",
+      "functionAggregation": "sum",
+      "text": {
+        "weights": {
+          "title": 4,
+          "sectionPath": 2,
+          "term": 5,
+          "definitionText": 4,
+          "formulaText": 3,
+          "formulaContext": 2,
+          "content": 2,
+          "allText": 3,
+          "tableRowsText": 3,
+          "keywords": 3,
+          "canonicalTerms": 2,
+          "guideHints": 1
+        }
+      }
+    }
+  ],
+  "defaultScoringProfile": "policyBoost",
+
+  "similarity": {
+    "@odata.type": "#Microsoft.Azure.Search.BM25Similarity"
+  },
+
+  "semantic": {
+    "defaultConfiguration": "policy-semantic",
+    "configurations": [
+      {
+        "name": "policy-semantic",
+        "rankingOrder": "BoostedRerankerScore",
+        "prioritizedFields": {
+          "titleField": { "fieldName": "title" },
+          "prioritizedContentFields": [
+            { "fieldName": "allText" },
+            { "fieldName": "content" },
+            { "fieldName": "definitionText" },
+            { "fieldName": "formulaContext" }
+          ],
+          "prioritizedKeywordsFields": [
+            { "fieldName": "keywords" },
+            { "fieldName": "canonicalTerms" }
+          ]
+        }
+      }
+    ]
+  },
+
+  "vectorSearch": {
+    "algorithms": [
+      {
+        "name": "hnsw-cosine",
+        "kind": "hnsw",
+        "hnswParameters": {
+          "metric": "cosine",
+          "m": 4,
+          "efConstruction": 400,
+          "efSearch": 500
+        }
+      }
+    ],
+    "compressions": [
+      {
+        "name": "sq-int8",
+        "kind": "scalarQuantization",
+        "scalarQuantizationParameters": {
+          "quantizedDataType": "int8"
+        },
+        "rescoringOptions": {
+          "enableRescoring": true,
+          "defaultOversampling": 10,
+          "rescoreStorageMethod": "preserveOriginals"
+        }
+      }
+    ],
+    "profiles": [
+      {
+        "name": "vs-policy-text",
+        "algorithm": "hnsw-cosine",
+        "compression": "sq-int8",
+        "vectorizer": "aoai-policy-embed"
+      }
+    ],
+    "vectorizers": [
+      {
+        "name": "aoai-policy-embed",
+        "kind": "azureOpenAI",
+        "azureOpenAIParameters": {
+          "resourceUri": "https://<your-aoai-resource>.openai.azure.com",
+          "deploymentId": "<your-embedding-deployment>",
+          "modelName": "text-embedding-3-large",
+          "apiKey": "<use-keyvault-or-entra-in-prod>"
+        }
+      }
+    ]
+  }
+}
